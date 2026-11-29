@@ -1,25 +1,65 @@
 {
  "source": "hackernews",
- "fetched_at": "2026-11-28T12:19:43.110861+00:00",
- "count": 253,
- "newest_item": "2026-11-27",
+ "fetched_at": "2026-11-29T12:33:14.650999+00:00",
+ "count": 254,
+ "newest_item": "2026-11-28",
  "items": [
+  {
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50681616",
+   "points": 489,
+   "num_comments": 145,
+   "published_iso": "2026-11-28T20:19:37+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "\"This message has been on the screen for almost two hours now.\"",
+   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "hn_url": "https://news.ycombinator.com/item?id=50680841",
+   "points": 79,
+   "num_comments": 63,
+   "published_iso": "2026-11-28T18:57:47+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "hn_url": "https://news.ycombinator.com/item?id=50676752",
+   "points": 309,
+   "num_comments": 94,
+   "published_iso": "2026-11-28T11:57:04+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
   {
    "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
    "url": "https://sessiongraph.ai/",
    "hn_url": "https://news.ycombinator.com/item?id=50671651",
-   "points": 68,
-   "num_comments": 27,
+   "points": 79,
+   "num_comments": 34,
    "published_iso": "2026-11-27T21:07:34+00:00",
    "content": "",
    "matched_query": "AI agent"
   },
   {
+   "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+   "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+   "hn_url": "https://news.ycombinator.com/item?id=50670443",
+   "points": 62,
+   "num_comments": 15,
+   "published_iso": "2026-11-27T18:59:55+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
    "title": "Show HN: DragDropMath – Learn math by feel",
    "url": "https://dragdropmath.com/",
    "hn_url": "https://news.ycombinator.com/item?id=50669673",
-   "points": 153,
-   "num_comments": 40,
+   "points": 171,
+   "num_comments": 48,
    "published_iso": "2026-11-27T17:56:28+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -28,8 +68,8 @@
    "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
    "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
    "hn_url": "https://news.ycombinator.com/item?id=50659841",
-   "points": 512,
-   "num_comments": 132,
+   "points": 518,
+   "num_comments": 136,
    "published_iso": "2026-11-26T21:08:05+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -38,8 +78,8 @@
    "title": "AMD-specific fork of llama.cpp",
    "url": "https://devnull.land/amd-specific-llama-cpp",
    "hn_url": "https://news.ycombinator.com/item?id=50657265",
-   "points": 387,
-   "num_comments": 95,
+   "points": 446,
+   "num_comments": 110,
    "published_iso": "2026-11-26T17:11:29+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -48,8 +88,8 @@
    "title": "Show HN: I wrote an entire Vim manual over 4 years",
    "url": "http://themouseless.dev/vim/",
    "hn_url": "https://news.ycombinator.com/item?id=50655868",
-   "points": 308,
-   "num_comments": 108,
+   "points": 312,
+   "num_comments": 118,
    "published_iso": "2026-11-26T14:44:22+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -58,8 +98,8 @@
    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "hn_url": "https://news.ycombinator.com/item?id=50653477",
-   "points": 421,
-   "num_comments": 333,
+   "points": 422,
+   "num_comments": 336,
    "published_iso": "2026-11-26T09:44:23+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -68,8 +108,8 @@
    "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
    "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
    "hn_url": "https://news.ycombinator.com/item?id=50651117",
-   "points": 511,
-   "num_comments": 275,
+   "points": 513,
+   "num_comments": 281,
    "published_iso": "2026-11-26T03:36:58+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -78,8 +118,8 @@
    "title": "Bare Metal Qwen",
    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
    "hn_url": "https://news.ycombinator.com/item?id=50648365",
-   "points": 235,
-   "num_comments": 60,
+   "points": 237,
+   "num_comments": 61,
    "published_iso": "2026-11-25T22:15:34+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -88,8 +128,8 @@
    "title": "In C++, = default and {} are not the same constructor",
    "url": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
    "hn_url": "https://news.ycombinator.com/item?id=50643199",
-   "points": 127,
-   "num_comments": 197,
+   "points": 130,
+   "num_comments": 198,
    "published_iso": "2026-11-25T15:20:15+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -98,8 +138,8 @@
    "title": "Limiting Charging to 80 Percent",
    "url": "https://www.jefftk.com/p/limiting-charging-to-80",
    "hn_url": "https://news.ycombinator.com/item?id=50642977",
-   "points": 74,
-   "num_comments": 84,
+   "points": 75,
+   "num_comments": 85,
    "published_iso": "2026-11-25T15:00:05+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -108,7 +148,7 @@
    "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
    "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
    "hn_url": "https://news.ycombinator.com/item?id=50638070",
-   "points": 134,
+   "points": 138,
    "num_comments": 20,
    "published_iso": "2026-11-25T03:28:06+00:00",
    "content": "",
@@ -118,7 +158,7 @@
    "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
    "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
    "hn_url": "https://news.ycombinator.com/item?id=50637890",
-   "points": 467,
+   "points": 468,
    "num_comments": 149,
    "published_iso": "2026-11-25T03:04:37+00:00",
    "content": "",
@@ -128,8 +168,8 @@
    "title": "Top open problems in mathematics ranked by LLM-assessed importance",
    "url": "https://www.proofatlas.ai/open-problems/",
    "hn_url": "https://news.ycombinator.com/item?id=50637871",
-   "points": 105,
-   "num_comments": 54,
+   "points": 106,
+   "num_comments": 56,
    "published_iso": "2026-11-25T03:01:36+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -148,8 +188,8 @@
    "title": "Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage",
    "url": "https://masondata.ai/",
    "hn_url": "https://news.ycombinator.com/item?id=50630294",
-   "points": 109,
-   "num_comments": 21,
+   "points": 111,
+   "num_comments": 22,
    "published_iso": "2026-11-24T16:11:52+00:00",
    "content": "",
    "matched_query": "tool calling"
@@ -159,7 +199,7 @@
    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
    "hn_url": "https://news.ycombinator.com/item?id=50627340",
    "points": 1033,
-   "num_comments": 415,
+   "num_comments": 416,
    "published_iso": "2026-11-24T12:40:15+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -208,7 +248,7 @@
    "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
    "url": "https://z.ai/blog/glm-5.4",
    "hn_url": "https://news.ycombinator.com/item?id=50609685",
-   "points": 1181,
+   "points": 1187,
    "num_comments": 388,
    "published_iso": "2026-11-23T10:06:43+00:00",
    "content": "",
@@ -229,7 +269,7 @@
    "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
    "hn_url": "https://news.ycombinator.com/item?id=50601280",
    "points": 468,
-   "num_comments": 135,
+   "num_comments": 136,
    "published_iso": "2026-11-22T16:44:48+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -288,8 +328,8 @@
    "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
    "url": "https://news.ycombinator.com/item?id=50583761",
    "hn_url": "https://news.ycombinator.com/item?id=50583761",
-   "points": 754,
-   "num_comments": 867,
+   "points": 758,
+   "num_comments": 868,
    "published_iso": "2026-11-20T23:18:32+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -2503,36 +2543,6 @@
    "published_iso": "2026-09-30T16:58:24+00:00",
    "content": "",
    "matched_query": "LLM"
-  },
-  {
-   "title": "RSS Feeds for Last.fm",
-   "url": "https://lfm.xiffy.nl/",
-   "hn_url": "https://news.ycombinator.com/item?id=49903862",
-   "points": 130,
-   "num_comments": 50,
-   "published_iso": "2026-09-30T03:00:05+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "GLM-5.3 and the spread of advanced cyber capabilities",
-   "url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
-   "hn_url": "https://news.ycombinator.com/item?id=49897075",
-   "points": 256,
-   "num_comments": 241,
-   "published_iso": "2026-09-29T17:31:26+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Unsurprisingly, Meta's new Muse AI agent blatantly ignores users permissions",
-   "url": "https://appleinsider.com/articles/26/09/28/metas-new-ai-agent-blatantly-ignores-users-permissions",
-   "hn_url": "https://news.ycombinator.com/item?id=49893709",
-   "points": 164,
-   "num_comments": 43,
-   "published_iso": "2026-09-29T14:15:24+00:00",
-   "content": "",
-   "matched_query": "AI agent"
   }
  ]
 }
