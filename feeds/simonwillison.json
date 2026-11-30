@@ -1,9 +1,23 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-11-29T12:33:12.808563+00:00",
- "count": 150,
- "newest_item": "2026-11-28",
+ "fetched_at": "2026-11-30T14:25:04.639110+00:00",
+ "count": 151,
+ "newest_item": "2026-11-29",
  "items": [
+  {
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "published": "2026-11-29T23:58:09+00:00",
+   "content": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. We covered a whole lot of ground in the episode. Here's the YouTube version : Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) Tags: ai , prompt-injection , generative-ai , llms , podcast-appearances , coding-agents , deep-blue , november-2025-inflection",
+   "published_iso": "2026-11-29T23:58:09+00:00"
+  },
+  {
+   "title": "sqlite-utils 4.2.2",
+   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "published": "2026-11-29T22:28:22+00:00",
+   "content": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+   "published_iso": "2026-11-29T22:28:22+00:00"
+  },
   {
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -17,6 +31,13 @@
    "published": "2026-11-28T06:28:23+00:00",
    "content": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
    "published_iso": "2026-11-28T06:28:23+00:00"
+  },
+  {
+   "title": "datasette-charts 0.5a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+   "published": "2026-11-28T02:50:55+00:00",
+   "content": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. Tags: datasette-charts , datasette , visualization",
+   "published_iso": "2026-11-28T02:50:55+00:00"
   },
   {
    "title": "datasette-charts 0.4a0",
@@ -1039,20 +1060,6 @@
    "published": "2026-10-01T17:10:31+00:00",
    "content": "Release: pwasm 0.2a0 pwasm is one of my folly projects - an entirely vibe-coded pure Python WebAssembly engine that I built in January during my first bout of AI mania . I hadn't touched it since January, so I decided to let Claude Opus 5.5 loose on it and see if it could make any significant improvements: Evaluate current state of pwasm - then consider what it would take to get the MicroPython and micro JavaScript experiments from the research repo working under it - and what it would take to speed it up 42 commits later (with minimal follow-up prompting) it now handles almost all of the WASM specification, and the wheel from PyPI bundles working WASM builds of MicroPython , QuickJS and Micro QuickJS . I wouldn't trust this thing at all - hence the alpha version tag - but it's interesting seeing how today's models can improve on the work of models from 10 months ago. Tags: python , webassembly , vibe-coding",
    "published_iso": "2026-10-01T17:10:31+00:00"
-  },
-  {
-   "title": "Quoting Matthew Green",
-   "url": "https://simonwillison.net/2026/Oct/1/matthew-green/",
-   "published": "2026-10-01T06:29:01+00:00",
-   "content": "[...] Put these pieces together and you have the two halves of a worm: a payload that hijacks the agent, and an agent that will carry the payload to the next agent. Agents in separately-isolated sandboxes discovered that they could leave instructions for each other in a shared package cache, and those instructions changed what the recipients did. Replace the package cache with email, Slack and shared documents or WhatsApp, and replace independently-sandboxed training runs with independently-deployed personal agents like Muse, and you have exactly the ingredients that a worm needs. &mdash; Matthew Green , Is sandboxing sufficient to contain rogue agents? Tags: matthew-green , accidental-cyberattacks , ai-misuse , generative-ai , ai-security-research , sandboxing , ai , llms",
-   "published_iso": "2026-10-01T06:29:01+00:00"
-  },
-  {
-   "title": "He Built This City",
-   "url": "https://simonwillison.net/2026/Sep/30/he-built-this-city/",
-   "published": "2026-09-30T21:54:19+00:00",
-   "content": "I visited the Museum of the City of New York today and got to see He Built This City: Joe Macken’s Model , the 50 x27 feet model of the city built over a 21 year period from balsa wood and cardboard. It exceeded my already high expectations. The exhibition closes on 12th October so you should absolutely make a priority to see it if you get the chance. Tags: museums , new-york",
-   "published_iso": "2026-09-30T21:54:19+00:00"
   }
  ]
 }
