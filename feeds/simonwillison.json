@@ -1,14 +1,42 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-11-30T14:25:04.639110+00:00",
- "count": 151,
- "newest_item": "2026-11-29",
+ "fetched_at": "2026-12-01T21:56:15.902685+00:00",
+ "count": 156,
+ "newest_item": "2026-12-01",
  "items": [
   {
-   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "title": "AT Protocol: The Spaces Public Beta is Now Live",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+   "published": "2026-12-01T20:48:54+00:00",
+   "content": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
+   "published_iso": "2026-12-01T20:48:54+00:00"
+  },
+  {
+   "title": "Quoting Josh Dunsterville",
+   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+   "published": "2026-12-01T16:10:18+00:00",
+   "content": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+   "published_iso": "2026-12-01T16:10:18+00:00"
+  },
+  {
+   "title": "datasette 1.0a45",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+   "published": "2026-12-01T00:04:32+00:00",
+   "content": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+   "published_iso": "2026-12-01T00:04:32+00:00"
+  },
+  {
+   "title": "Week Progress",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "published": "2026-11-30T19:57:27+00:00",
+   "content": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+   "published_iso": "2026-11-30T19:57:27+00:00"
+  },
+  {
+   "title": "Lenny's Podcast: Coding is solved—now what do we do?",
    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
    "published": "2026-11-29T23:58:09+00:00",
-   "content": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. We covered a whole lot of ground in the episode. Here's the YouTube version : Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) Tags: ai , prompt-injection , generative-ai , llms , podcast-appearances , coding-agents , deep-blue , november-2025-inflection",
+   "content": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. And on fears of AI takeover (at 1:04:49 : The one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen. And human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on. If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening. That's a very optimistic take on all of this. But I do think it's important to remember that stuff does not just happen to people, people happen to everything else . We covered a whole lot of ground in the episode. Here's the YouTube version : Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The job is management now 40:26 Has any career been upended this quickly? 42:19 Mathematicians are having it worse 44:33 OpenAI accidentally hacking Hugging Face 49:25 The million fridges problem 52:59 The Challenger disaster that didn't happen: prompt injection 57:58 Predictions for 2027: speed 1:01:09 Recursive self-improvement is already happening 1:04:49 Agents don't have agency 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe) 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead) 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular) Tags: ai , prompt-injection , generative-ai , llms , podcast-appearances , coding-agents , deep-blue , november-2025-inflection",
    "published_iso": "2026-11-29T23:58:09+00:00"
   },
   {
@@ -138,11 +166,25 @@
    "published_iso": "2026-11-23T21:46:35+00:00"
   },
   {
+   "title": "llm-glm 0.1",
+   "url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+   "published": "2026-11-23T20:19:15+00:00",
+   "content": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
+   "published_iso": "2026-11-23T20:19:15+00:00"
+  },
+  {
    "title": "datasette-charts 0.1a0",
    "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
    "published": "2026-11-23T00:37:20+00:00",
    "content": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here . It looks like this: The new charts plugin works against any table or arbitrary SQL query in Datasette. It defines several different chart types (using vendored D3 , Observable Plot , and topojson-client ), each with a set of heuristics for identifying when they might be a good match for a specific set of rows. Those suggestion thumbnails at the top are actual visualizations driven by the data, and selecting one pulls up the full chart along with tools for modifying it. You can also manually construct a chart from scratch. As with other Datasette visualization plugins, the current state of your chart is persisted in a #fragment in the URL - so you can bookmark charts or share them with others. The most important feature is that the charts take all rows into account . Previous charting plugins like datasette-vega would only show charts for the current page of results, generally up to 100 rows. The new plugin compiles each chart to a SQL query that aggregates across the entire result set (potentially millions of rows) using GROUP BY, time bucketing, and window functions. Each query returns a result capped at 5,000 rows, suitable for display on the chart. The plugin uses sampling to help suggest charts for larger tables without evaluating the full result set. I'm really happy with this initial release of the plugin. It's still very much an alpha, but it's the closest I've got to the dream of Datasette helping visualize data with as little required direction from the user as possible. Tags: coding-agents , generative-ai , projects , ai , llms , datasette-charts , sqlite , datasette , visualization , claude-mythos-fable",
    "published_iso": "2026-11-23T00:37:20+00:00"
+  },
+  {
+   "title": "datasette 1.0a44",
+   "url": "https://simonwillison.net/2026/Nov/23/datasette/",
+   "published": "2026-11-23T00:00:40+00:00",
+   "content": "Release: datasette 1.0a44 Alpha release that settles a great deal of the outstanding JSON and internal APIs needed prior to the stable 1.0 release. Tags: datasette",
+   "published_iso": "2026-11-23T00:00:40+00:00"
   },
   {
    "title": "Select Styling Specimens",
@@ -1053,13 +1095,6 @@
    "published": "2026-10-02T22:57:38+00:00",
    "content": "Museum: Rex&#x27;s Dino Store Located just before the turnstiles in the Grand Army Plaza subway station at the north end of Brooklyn's Prospect Park is this former newsstand which is now operated by a dinosaur. The density of dinosaur puns is exceptional . Tags: art , new-york",
    "published_iso": "2026-10-02T22:57:38+00:00"
-  },
-  {
-   "title": "pwasm 0.2a0",
-   "url": "https://simonwillison.net/2026/Oct/1/pwasm/",
-   "published": "2026-10-01T17:10:31+00:00",
-   "content": "Release: pwasm 0.2a0 pwasm is one of my folly projects - an entirely vibe-coded pure Python WebAssembly engine that I built in January during my first bout of AI mania . I hadn't touched it since January, so I decided to let Claude Opus 5.5 loose on it and see if it could make any significant improvements: Evaluate current state of pwasm - then consider what it would take to get the MicroPython and micro JavaScript experiments from the research repo working under it - and what it would take to speed it up 42 commits later (with minimal follow-up prompting) it now handles almost all of the WASM specification, and the wheel from PyPI bundles working WASM builds of MicroPython , QuickJS and Micro QuickJS . I wouldn't trust this thing at all - hence the alpha version tag - but it's interesting seeing how today's models can improve on the work of models from 10 months ago. Tags: python , webassembly , vibe-coding",
-   "published_iso": "2026-10-01T17:10:31+00:00"
   }
  ]
 }

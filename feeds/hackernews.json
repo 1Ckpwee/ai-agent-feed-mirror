@@ -1,15 +1,75 @@
 {
  "source": "hackernews",
- "fetched_at": "2026-11-30T14:25:09.621857+00:00",
- "count": 255,
- "newest_item": "2026-11-30",
+ "fetched_at": "2026-12-01T21:56:18.051350+00:00",
+ "count": 251,
+ "newest_item": "2026-12-01",
  "items": [
   {
-   "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50713966",
+   "points": 213,
+   "num_comments": 180,
+   "published_iso": "2026-12-01T12:13:00+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "It seems a Gemini ban might not be limited to just Gemini",
+   "url": "https://flaviocopes.com/google-ai-account-bans/",
+   "hn_url": "https://news.ycombinator.com/item?id=50712458",
+   "points": 61,
+   "num_comments": 25,
+   "published_iso": "2026-12-01T08:57:09+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+   "url": "https://bel.belfortlabs.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50707490",
+   "points": 254,
+   "num_comments": 97,
+   "published_iso": "2026-11-30T22:27:19+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "Writing a paper is no longer a signal",
+   "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+   "hn_url": "https://news.ycombinator.com/item?id=50706635",
+   "points": 372,
+   "num_comments": 297,
+   "published_iso": "2026-11-30T21:27:13+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+   "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+   "hn_url": "https://news.ycombinator.com/item?id=50703563",
+   "points": 259,
+   "num_comments": 210,
+   "published_iso": "2026-11-30T18:11:45+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "hn_url": "https://news.ycombinator.com/item?id=50701430",
+   "points": 165,
+   "num_comments": 71,
+   "published_iso": "2026-11-30T15:52:05+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "url": "https://weights-as-code.pages.dev/",
    "hn_url": "https://news.ycombinator.com/item?id=50699217",
-   "points": 116,
-   "num_comments": 23,
+   "points": 528,
+   "num_comments": 182,
    "published_iso": "2026-11-30T13:00:19+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -18,8 +78,8 @@
    "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
    "url": "https://news.ycombinator.com/item?id=50697631",
    "hn_url": "https://news.ycombinator.com/item?id=50697631",
-   "points": 519,
-   "num_comments": 170,
+   "points": 699,
+   "num_comments": 227,
    "published_iso": "2026-11-30T09:28:41+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -28,8 +88,8 @@
    "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
    "url": "https://arxiv.org/abs/2611.27425",
    "hn_url": "https://news.ycombinator.com/item?id=50689903",
-   "points": 243,
-   "num_comments": 75,
+   "points": 256,
+   "num_comments": 84,
    "published_iso": "2026-11-29T17:12:02+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -39,17 +99,27 @@
    "url": "https://pequalnp.com/pnp",
    "hn_url": "https://news.ycombinator.com/item?id=50687817",
    "points": 94,
-   "num_comments": 87,
+   "num_comments": 88,
    "published_iso": "2026-11-29T13:43:04+00:00",
    "content": "",
    "matched_query": "AI agent"
   },
   {
+   "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+   "hn_url": "https://news.ycombinator.com/item?id=50681678",
+   "points": 139,
+   "num_comments": 36,
+   "published_iso": "2026-11-28T20:26:46+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
    "title": "Show HN: I made a tiny live replica of SFO",
    "url": "https://tinysfo.com/",
    "hn_url": "https://news.ycombinator.com/item?id=50681616",
-   "points": 606,
-   "num_comments": 182,
+   "points": 623,
+   "num_comments": 186,
    "published_iso": "2026-11-28T20:19:37+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -58,8 +128,8 @@
    "title": "\"This message has been on the screen for almost two hours now.\"",
    "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
    "hn_url": "https://news.ycombinator.com/item?id=50680841",
-   "points": 316,
-   "num_comments": 189,
+   "points": 339,
+   "num_comments": 225,
    "published_iso": "2026-11-28T18:57:47+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -69,7 +139,7 @@
    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
    "hn_url": "https://news.ycombinator.com/item?id=50676752",
    "points": 323,
-   "num_comments": 98,
+   "num_comments": 99,
    "published_iso": "2026-11-28T11:57:04+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -78,8 +148,8 @@
    "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
    "url": "https://sessiongraph.ai/",
    "hn_url": "https://news.ycombinator.com/item?id=50671651",
-   "points": 80,
-   "num_comments": 35,
+   "points": 81,
+   "num_comments": 39,
    "published_iso": "2026-11-27T21:07:34+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -98,7 +168,7 @@
    "title": "Show HN: DragDropMath – Learn math by feel",
    "url": "https://dragdropmath.com/",
    "hn_url": "https://news.ycombinator.com/item?id=50669673",
-   "points": 177,
+   "points": 180,
    "num_comments": 51,
    "published_iso": "2026-11-27T17:56:28+00:00",
    "content": "",
@@ -108,7 +178,7 @@
    "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
    "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
    "hn_url": "https://news.ycombinator.com/item?id=50659841",
-   "points": 520,
+   "points": 523,
    "num_comments": 141,
    "published_iso": "2026-11-26T21:08:05+00:00",
    "content": "",
@@ -118,7 +188,7 @@
    "title": "AMD-specific fork of llama.cpp",
    "url": "https://devnull.land/amd-specific-llama-cpp",
    "hn_url": "https://news.ycombinator.com/item?id=50657265",
-   "points": 448,
+   "points": 450,
    "num_comments": 110,
    "published_iso": "2026-11-26T17:11:29+00:00",
    "content": "",
@@ -129,7 +199,7 @@
    "url": "http://themouseless.dev/vim/",
    "hn_url": "https://news.ycombinator.com/item?id=50655868",
    "points": 313,
-   "num_comments": 122,
+   "num_comments": 123,
    "published_iso": "2026-11-26T14:44:22+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -139,7 +209,7 @@
    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
    "hn_url": "https://news.ycombinator.com/item?id=50653477",
    "points": 427,
-   "num_comments": 339,
+   "num_comments": 340,
    "published_iso": "2026-11-26T09:44:23+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -158,7 +228,7 @@
    "title": "Bare Metal Qwen",
    "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
    "hn_url": "https://news.ycombinator.com/item?id=50648365",
-   "points": 238,
+   "points": 239,
    "num_comments": 61,
    "published_iso": "2026-11-25T22:15:34+00:00",
    "content": "",
@@ -169,7 +239,7 @@
    "url": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
    "hn_url": "https://news.ycombinator.com/item?id=50643199",
    "points": 131,
-   "num_comments": 199,
+   "num_comments": 201,
    "published_iso": "2026-11-25T15:20:15+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -189,7 +259,7 @@
    "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
    "hn_url": "https://news.ycombinator.com/item?id=50638070",
    "points": 138,
-   "num_comments": 20,
+   "num_comments": 21,
    "published_iso": "2026-11-25T03:28:06+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -219,7 +289,7 @@
    "url": "https://news.ycombinator.com/item?id=50634426",
    "hn_url": "https://news.ycombinator.com/item?id=50634426",
    "points": 112,
-   "num_comments": 113,
+   "num_comments": 114,
    "published_iso": "2026-11-24T20:44:15+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -238,8 +308,8 @@
    "title": "LLM agents work for their parent companies, not for you",
    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
    "hn_url": "https://news.ycombinator.com/item?id=50627340",
-   "points": 1034,
-   "num_comments": 415,
+   "points": 1035,
+   "num_comments": 417,
    "published_iso": "2026-11-24T12:40:15+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -248,7 +318,7 @@
    "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
    "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
    "hn_url": "https://news.ycombinator.com/item?id=50624446",
-   "points": 299,
+   "points": 300,
    "num_comments": 112,
    "published_iso": "2026-11-24T06:22:36+00:00",
    "content": "",
@@ -288,7 +358,7 @@
    "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
    "url": "https://z.ai/blog/glm-5.4",
    "hn_url": "https://news.ycombinator.com/item?id=50609685",
-   "points": 1188,
+   "points": 1189,
    "num_comments": 387,
    "published_iso": "2026-11-23T10:06:43+00:00",
    "content": "",
@@ -308,8 +378,8 @@
    "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
    "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
    "hn_url": "https://news.ycombinator.com/item?id=50601280",
-   "points": 468,
-   "num_comments": 136,
+   "points": 471,
+   "num_comments": 138,
    "published_iso": "2026-11-22T16:44:48+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -2443,116 +2513,6 @@
    "published_iso": "2026-10-03T07:28:54+00:00",
    "content": "",
    "matched_query": "tool calling"
-  },
-  {
-   "title": "Show HN: Made an open-source Lego AI generator",
-   "url": "https://github.com/anteloc/ldraw-nova",
-   "hn_url": "https://news.ycombinator.com/item?id=49937916",
-   "points": 170,
-   "num_comments": 52,
-   "published_iso": "2026-10-02T20:00:15+00:00",
-   "content": "",
-   "matched_query": "AI agent"
-  },
-  {
-   "title": "Show HN: Pi pod – Run your pi coding agent in sandboxes on your own server",
-   "url": "https://pipod.dev/",
-   "hn_url": "https://news.ycombinator.com/item?id=49937304",
-   "points": 121,
-   "num_comments": 47,
-   "published_iso": "2026-10-02T19:10:38+00:00",
-   "content": "",
-   "matched_query": "AI agent"
-  },
-  {
-   "title": "From the creator of Redis; run LLM locally with ds4",
-   "url": "https://dwarfstar.sh/",
-   "hn_url": "https://news.ycombinator.com/item?id=49936575",
-   "points": 367,
-   "num_comments": 107,
-   "published_iso": "2026-10-02T18:01:16+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "One month coding with GLM 5.3 Flash",
-   "url": "https://wagtail.org/blog/one-month-on-glm-53-flash/",
-   "hn_url": "https://news.ycombinator.com/item?id=49934620",
-   "points": 233,
-   "num_comments": 180,
-   "published_iso": "2026-10-02T15:29:15+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Decision models like Jev don't beat LLM-as-a-judge or traditional classifiers",
-   "url": "https://developers.redhat.com/articles/2026/10/02/benchmarking-ai-decision-models-against-traditional-guardrails",
-   "hn_url": "https://news.ycombinator.com/item?id=49933476",
-   "points": 168,
-   "num_comments": 76,
-   "published_iso": "2026-10-02T13:47:41+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Don't be fooled–LLMs don't reason",
-   "url": "https://www.technologyreview.com/2026/10/02/1145639/dont-be-fooled-llms-dont-reason/",
-   "hn_url": "https://news.ycombinator.com/item?id=49933459",
-   "points": 76,
-   "num_comments": 161,
-   "published_iso": "2026-10-02T13:45:42+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "GPT-6 Astra plays World of Warcraft for the first time with agent-wow",
-   "url": "https://agent-wow.sh/gpt-6-astra-plays-world-of-warcraft-for-the-first-time-with-agent-wow/",
-   "hn_url": "https://news.ycombinator.com/item?id=49933251",
-   "points": 77,
-   "num_comments": 60,
-   "published_iso": "2026-10-02T13:19:47+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Greg Kroah-Hartman – Security in the LLM Age [video]",
-   "url": "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
-   "hn_url": "https://news.ycombinator.com/item?id=49929391",
-   "points": 345,
-   "num_comments": 128,
-   "published_iso": "2026-10-02T02:51:27+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "ArXiv's Updated Rate Limit Policy",
-   "url": "https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy/",
-   "hn_url": "https://news.ycombinator.com/item?id=49926512",
-   "points": 152,
-   "num_comments": 76,
-   "published_iso": "2026-10-01T20:12:15+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Identity Management for Agentic AI [pdf] (2025)",
-   "url": "https://openid.net/wp-content/uploads/2025/10/Identity-Management-for-Agentic-AI.pdf",
-   "hn_url": "https://news.ycombinator.com/item?id=49922736",
-   "points": 82,
-   "num_comments": 28,
-   "published_iso": "2026-10-01T15:11:10+00:00",
-   "content": "",
-   "matched_query": "AI agent"
-  },
-  {
-   "title": "Ask HN: Who wants to be hired? (October 2026)",
-   "url": "https://news.ycombinator.com/item?id=49922568",
-   "hn_url": "https://news.ycombinator.com/item?id=49922568",
-   "points": 136,
-   "num_comments": 648,
-   "published_iso": "2026-10-01T15:02:07+00:00",
-   "content": "",
-   "matched_query": "AI agent"
   }
  ]
 }
