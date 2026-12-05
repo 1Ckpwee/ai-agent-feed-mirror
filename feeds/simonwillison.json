@@ -1,9 +1,37 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-12-04T04:47:02.006439+00:00",
- "count": 160,
- "newest_item": "2026-12-03",
+ "fetched_at": "2026-12-05T12:35:10.054323+00:00",
+ "count": 163,
+ "newest_item": "2026-12-05",
  "items": [
+  {
+   "title": "Quoting Lawrence Lessig",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "published": "2026-12-05T06:14:18+00:00",
+   "content": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. &mdash; Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
+   "published_iso": "2026-12-05T06:14:18+00:00"
+  },
+  {
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "published": "2026-12-04T23:54:46+00:00",
+   "content": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-lite , psf , podcast-appearances , datasette-agent",
+   "published_iso": "2026-12-04T23:54:46+00:00"
+  },
+  {
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "published": "2026-12-04T23:34:10+00:00",
+   "content": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+   "published_iso": "2026-12-04T23:34:10+00:00"
+  },
+  {
+   "title": "November sponsors-only newsletter",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "published": "2026-12-04T18:48:52+00:00",
+   "content": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+   "published_iso": "2026-12-04T18:48:52+00:00"
+  },
   {
    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
@@ -1116,13 +1144,6 @@
    "published": "2026-10-06T15:17:39+00:00",
    "content": "Tool: Scrimshaw Jukebox I wanted to see if Claude Opus 5.5 could compose music, so I tried this : I want you to write some computer game music for me. First design simple text based format for the music and build an artifact that can play it out loud - include some example tracks in that artifact I am looking for music of the quality of the original secret of Monkey Island It leaned a lot harder into the Monkey Island theme than I had intended, but the results are surprisingly good. I wonder if the ability to compose competent music is similar to the 3D graphics thing - a new capability for text models that emerged in the past few months? Would need some careful experiments with other recent and not-so-recent models to confirm if this is new or if they've been able to do this for a while. Tags: ai , generative-ai , llms , claude , vibe-coding",
    "published_iso": "2026-10-06T15:17:39+00:00"
-  },
-  {
-   "title": "Quoting Felix Rieseberg",
-   "url": "https://simonwillison.net/2026/Oct/5/felix-rieseberg/",
-   "published": "2026-10-05T23:56:47+00:00",
-   "content": "The \"old\" version of Cowork runs model inference in the cloud, executing tool calls in an Anthropic-provided VM we shipped to your computer. We added the VM for capability, safety, and security reasons - mapping in just the data you explicitly added to your session. People loved what they were able to do with Claude but didn't love the disk, battery, and performance cost of running the VM locally. Also, people didn't love that closing your laptop means the work stops. The \"new\" version of Cowork runs model inference and the VM in the cloud. Each session gets its own sandbox, not sharing state with other sessions. When the VM needs something on the users' device (like a file), the desktop app is responsible for that file access tool call. [...] We think this solves a lot of problems we've heard about (like using Cowork from a phone, keeping work running, or getting all the same power without losing battery to the VM) &mdash; Felix Rieseberg , Anthropic, see also this help page Tags: claude-cowork , anthropic , claude , generative-ai , ai , general-agents , llms",
-   "published_iso": "2026-10-05T23:56:47+00:00"
   }
  ]
 }
