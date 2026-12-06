@@ -1,15 +1,45 @@
 {
  "source": "hackernews",
- "fetched_at": "2026-12-05T12:35:12.275890+00:00",
+ "fetched_at": "2026-12-06T12:35:40.767322+00:00",
  "count": 251,
- "newest_item": "2026-12-05",
+ "newest_item": "2026-12-06",
  "items": [
+  {
+   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "hn_url": "https://news.ycombinator.com/item?id=50780294",
+   "points": 83,
+   "num_comments": 19,
+   "published_iso": "2026-12-06T02:30:00+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "“I know better than you”: Evaluating silent instruction overrides",
+   "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+   "hn_url": "https://news.ycombinator.com/item?id=50778581",
+   "points": 65,
+   "num_comments": 48,
+   "published_iso": "2026-12-05T22:28:18+00:00",
+   "content": "",
+   "matched_query": "evals"
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "hn_url": "https://news.ycombinator.com/item?id=50774578",
+   "points": 434,
+   "num_comments": 151,
+   "published_iso": "2026-12-05T15:38:36+00:00",
+   "content": "",
+   "matched_query": "AI agent"
+  },
   {
    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
    "url": "https://andonlabs.com/evals/mmm-bench",
    "hn_url": "https://news.ycombinator.com/item?id=50769052",
-   "points": 158,
-   "num_comments": 102,
+   "points": 273,
+   "num_comments": 189,
    "published_iso": "2026-12-05T01:02:50+00:00",
    "content": "",
    "matched_query": "evals"
@@ -28,8 +58,8 @@
    "title": "C64 3D first person game written in assembly by an LLM",
    "url": "https://github.com/needlestack/lest-c64",
    "hn_url": "https://news.ycombinator.com/item?id=50765708",
-   "points": 121,
-   "num_comments": 48,
+   "points": 128,
+   "num_comments": 53,
    "published_iso": "2026-12-04T19:33:25+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -48,8 +78,8 @@
    "title": "I quit big tech to build with AI",
    "url": "https://drawsolve.com/blog/building-with-ai",
    "hn_url": "https://news.ycombinator.com/item?id=50754860",
-   "points": 853,
-   "num_comments": 470,
+   "points": 873,
+   "num_comments": 487,
    "published_iso": "2026-12-04T00:55:48+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -99,7 +129,7 @@
    "url": "https://gomodel.enterpilot.io/",
    "hn_url": "https://news.ycombinator.com/item?id=50715415",
    "points": 68,
-   "num_comments": 38,
+   "num_comments": 39,
    "published_iso": "2026-12-01T14:24:52+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -168,7 +198,7 @@
    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
    "url": "https://weights-as-code.pages.dev/",
    "hn_url": "https://news.ycombinator.com/item?id=50699217",
-   "points": 534,
+   "points": 535,
    "num_comments": 189,
    "published_iso": "2026-11-30T13:00:19+00:00",
    "content": "",
@@ -298,7 +328,7 @@
    "title": "Show HN: I wrote an entire Vim manual over 4 years",
    "url": "http://themouseless.dev/vim/",
    "hn_url": "https://news.ycombinator.com/item?id=50655868",
-   "points": 313,
+   "points": 314,
    "num_comments": 124,
    "published_iso": "2026-11-26T14:44:22+00:00",
    "content": "",
@@ -2481,36 +2511,6 @@
    "points": 73,
    "num_comments": 52,
    "published_iso": "2026-10-07T16:59:11+00:00",
-   "content": "",
-   "matched_query": "AI agent"
-  },
-  {
-   "title": "Write Like It's 1866: LLMs Relearn Telegraphese",
-   "url": "https://fiveminutesforward.com/post/2026-10-04-telegraph-test/",
-   "hn_url": "https://news.ycombinator.com/item?id=49991580",
-   "points": 98,
-   "num_comments": 58,
-   "published_iso": "2026-10-07T12:04:36+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Show HN: NanoMuse – An open-source AI agent for your phone and computer",
-   "url": "https://github.com/nano-muse/nanoMuse",
-   "hn_url": "https://news.ycombinator.com/item?id=49987765",
-   "points": 68,
-   "num_comments": 21,
-   "published_iso": "2026-10-07T03:30:44+00:00",
-   "content": "",
-   "matched_query": "AI agent"
-  },
-  {
-   "title": "South Korea says AI agents appear to have been used to hack the country's banks",
-   "url": "https://www.reuters.com/world/south-koreas-lee-says-ai-appears-have-been-used-bank-hacks-2026-10-06/",
-   "hn_url": "https://news.ycombinator.com/item?id=49985861",
-   "points": 100,
-   "num_comments": 32,
-   "published_iso": "2026-10-06T23:50:33+00:00",
    "content": "",
    "matched_query": "AI agent"
   }
