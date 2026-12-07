@@ -1,14 +1,28 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-12-06T12:35:39.174165+00:00",
- "count": 155,
- "newest_item": "2026-12-05",
+ "fetched_at": "2026-12-07T14:11:41.820046+00:00",
+ "count": 154,
+ "newest_item": "2026-12-07",
  "items": [
   {
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "published": "2026-12-07T05:33:18+00:00",
+   "content": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+   "published_iso": "2026-12-07T05:33:18+00:00"
+  },
+  {
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "published": "2026-12-06T21:40:29+00:00",
+   "content": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+   "published_iso": "2026-12-06T21:40:29+00:00"
+  },
+  {
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
    "published": "2026-12-05T23:57:34+00:00",
-   "content": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+   "content": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
    "published_iso": "2026-12-05T23:57:34+00:00"
   },
   {
@@ -1067,27 +1081,6 @@
    "published": "2026-10-08T21:05:44+00:00",
    "content": "Computer programming is, fundamentally, about two things: Problem-solving using computers Learning to control complexity while solving these problems I have a hard time imagining a future where knowing how to solve problems with computers and how to control the complexity of those solutions is less valuable than it is today, so I think it will continue to be a viable career even with the advent of AI tools. &mdash; Carson Gross Tags: computer-science , carson-gross , careers , ai",
    "published_iso": "2026-10-08T21:05:44+00:00"
-  },
-  {
-   "title": "Quoting Ben Affleck",
-   "url": "https://simonwillison.net/2026/Oct/7/ben-affleck/",
-   "published": "2026-10-07T23:14:58+00:00",
-   "content": "I've always been kind of into computers since I was young. And then when film started to move from analog film to digital, I became more interested in that aspect of it. And the visual effects workflow for many years has included machine learning. So I can write like pretty shitty Python scripts and stuff like that because with convolutional neural networks, which were the sort of precursors to what the transformer can do, which is just much more computation simultaneously, you would do things like look at what's called a tensor, which is just the numerical translation of a visual image in numbers — like the batch number, the frame number, the red, green, and blue values of each pixel in each frame. And a tensor, you use a convolutional neural network to identify patterns in that that would reveal what's called edge detection or feature extraction, which is just identifying patterns enough to know like this is where the window ledge is, so we can more easily take the green screen image out and replace it with something. &mdash; Ben Affleck , Pythonista Tags: machine-learning , python",
-   "published_iso": "2026-10-07T23:14:58+00:00"
-  },
-  {
-   "title": "Claude Haiku 5.5",
-   "url": "https://simonwillison.net/2026/Oct/7/claude-haiku-5-5/",
-   "published": "2026-10-07T20:56:21+00:00",
-   "content": "As previously promised , here's Anthropic's new fast, low cost model: Introducing Claude Haiku 5.5 . The previous Haiku, 4.5, was very much showing its age. It came out almost a year ago , and was priced at $1/million input and $5/million output - relatively expensive even back then, and a full 10x the price of OpenAI's GPT-6 Luna , released last month. The new Haiku exactly matches the price of GPT-6 Luna - $0.10/$0.50 - up to 100,000 tokens. Beyond 100,000 tokens the price increases 5x to $0.50/$2.50. Luna itself has a price increase at 272,000 tokens but only to $0.20/$0.75. Haiku 5.5 also uses a new, less generous tokenizer. My Claude Token Counter tool shows that the same long prompt uses around 1.25x as many tokens with Haiku 5.5 compared to Haiku 4.5, so there's a hidden price increase there. If your workloads fit in 100,000 tokens, Haiku is the same price as Luna and reports higher benchmark scores. Above 100,000 tokens, Luna looks like a much better deal. The most recent release of llm-anthropic finally fixed it so I don't need to ship a new version of that plugin for every new model. I tested the new model like this: llm install -U llm-anthropic llm anthropic refresh llm -m claude-haiku-5.5 \"Generate an SVG of a pelican riding a bicycle\" -o thinking_effort low Pelicans Here are pelicans for low, medium, high, xhigh, and max . The new Haiku doesn't let you disable reasoning, and defaults to medium . I got a good bicycle frame for everything beyond low . The low effort pelican cost 0.0936 cents and took 7 seconds. This max effort pelican (with a reasoning trace that starts \"This is the classic pelican-on-bicycle SVG test...\") took 5 minutes 9 seconds to generate, but still only cost me 3.3826 cents : (Since the reasoning trace exhibits awareness of the benchmark, here's Generate an SVG of an armadillo in fishnet tights jaywalking on Mars (on xhigh) , and the same prompt against some other recent models . Background on that .) For comparison, here's the pelican I got a year ago from Haiku 4.5 (for 0.7583 cents - Haiku 4.5 did not support reasoning levels). It sucked at drawing pelicans: And a generous API credit scheme for subscribers In addition to Haiku 5.5, Anthropic announced today that they are halving the price of cache reads for Sonnet 5.5. They've also added API credits to subscription plans: Second, this week, we’ll roll out a new monthly API credit to all Max and Team subscribers for use on the Claude Platform . Max 5x users will get $100 in credits per month, Max 20x users will get $200, and Team subscribers will receive up to $500, pooled across their users. Claiming this is pleasantly easy: navigate to Settings -> Billing and select the API organization that should benefit from the credits every month: The API credits exactly match the cost of the subscription itself. This is really generous - it makes it much easier for subscribers to use the API. Anthropic also let you disable auto-reload for the API, with the consequence that \"API requests will stop when your balance runs out\" - exactly what you want if you're planning to burn through those API credits without risk of a nasty billing surprise . Note that the monthly credits do not roll over - use them or lose them. OpenAI still allow you to use your Codex subscription for personal API use, which works out as a better deal for heavy API users. This new credit scheme goes at least some way to overcoming that difference. Tags: ai , generative-ai , llms , anthropic , claude , llm-pricing , pelican-riding-a-bicycle , llm-release",
-   "published_iso": "2026-10-07T20:56:21+00:00"
-  },
-  {
-   "title": "Anti-Patterns in Software Blogging",
-   "url": "https://simonwillison.net/2026/Oct/7/anti-patterns-in-software-blogging/",
-   "published": "2026-10-07T14:53:51+00:00",
-   "content": "Anti-Patterns in Software Blogging Some excellent writing advice from Michael Lynch. Michael warns against \"meandering intros\", misjudging your reader's existing knowledge, assuming they'll read your previous posts, and excessive formality. He also warns against overreliance on links as an excuse not to explain terminology. This one hurt! I do this all the time, but I have a nagging suspicion that almost nobody ever clicks on them. (In a Lobste.rs comment Michael clarifies that \"My rule of thumb is that my article should still make sense to the reader even if they don't click any links\". That works for me.) This point about using your own voice is crucial: Beginner software bloggers suffer from a mass delusion that you have to write in a stiff, overly formal way for people to take you seriously [...] Just write the way you talk. With so many developers delegating their writing to AI, software blogging is becoming bland and homogenous. Readers are hungry for writing with personality. Via Lobste.rs Tags: blogging , writing , michael-lynch",
-   "published_iso": "2026-10-07T14:53:51+00:00"
   }
  ]
 }
