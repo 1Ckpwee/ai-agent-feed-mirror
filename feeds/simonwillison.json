@@ -1,9 +1,51 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-12-08T14:53:16.870612+00:00",
- "count": 153,
- "newest_item": "2026-12-07",
+ "fetched_at": "2026-12-09T17:20:05.822714+00:00",
+ "count": 157,
+ "newest_item": "2026-12-09",
  "items": [
+  {
+   "title": "datasette 1.0a48",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "published": "2026-12-09T05:52:48+00:00",
+   "content": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables. Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. Video in PR . You can now configure Datasette to allow CORS requests from a specific list of domains. Tags: cors , datasette , annotated-release-notes",
+   "published_iso": "2026-12-09T05:52:48+00:00"
+  },
+  {
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "published": "2026-12-09T04:01:29+00:00",
+   "content": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new Spaces mechanism , which entered public beta on December 1st . Here's what I see when I'm signed in: I've shared a copy of the NYC squirrel census , compiled into a SQLite database. You can see the dbshare.town page for that here , but note that the actual data is stored in my PDS. If you click the \"Open in Datasette Lite\" link you'll get a URL like this one: https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db Which decodes to: ...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&name=/3n46v7zz7ud2d.db That URL for retrieving the SQLite database file from my PDS is stable - the ?did= is my identity, the &cid= is a content hash. I'm not sure what &name= is for, it's not listed in the getBlob documentation - maybe it's there just to ensure the URL ends in .db ? Bluesky's PDS serves open CORS headers (confirmed by my CORS fetch tester tool ), which means client-side web apps like Datasette Lite can directly access files that are hosted there. Outsourcing file hosting to someone else Hosting files for other people is a risky business, especially as a free, volunteer-run service. A guide to potential liability pitfalls for people running a Mastodon instance is a handy description of some of the challenges involved. A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user's own provider of choice. Apps like dbshare.town work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing applications without having to engage a lawyer before they launch their service! A bit more on how it works You sign into dbshare.town using your AT Protocol handle (mine is simonwillison.net ) - which redirects you to your host (likely Bluesky itself) and presents the following authorization dialog: Note that it's requesting Spaces access to town.dbshare.vault . If you view that dbshare.town/client-metadata.json file you can see the encoded scopes it's requesting, pretty-printed here: atproto repo:town.dbshare.database repo:town.dbshare.like repo:town.dbshare.profile blob:application/x-sqlite3 blob:image/* space:town.dbshare.vault ?collection=town.dbshare.database &action=read_self &action=create &action=update &action=delete &manage=create Those repo:town.dbshare. scopes define collections in the user's repository (a \"content-addressed Merkle-tree\", for what it's worth ) that the application will be able to write to. This is where your public shared databases will be stored - on your own PDS, not on the dbshare.town service. The blob: scopes define the types of files that can be uploaded by the app - here that's SQLite database files and any type of image. The space:town.dbshare.vault bit is documented here . A space is effectively a namespace within your PDS that you can control access to, so it's private by default but specific AT Protocol users (or groups of users) can be granted permission to access it. CORS-enabled file uploads I uploaded a new file through the dbshare.town UI and used \"copy as curl\" to grab the request made by my browser. The uploaded data went directly to my PDS via the com.atproto.repo.uploadBlob method: curl 'https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.repo.uploadBlob' \\ -X 'POST' \\ -H 'Content-Type: application/x-sqlite3' \\ -H 'Accept: */*' \\ -H 'Authorization: DPoP eyJ0e...' \\ -H 'Sec-Fetch-Site: cross-site' \\ -H 'Sec-Fetch-Mode: cors' \\ -H 'Origin: https://dbshare.town' \\ -H 'Content-Length: 835584' \\ -H 'DPoP: eyJhb...' \\ -H 'Priority: u=3, i' \\ -H 'atproto-accept-labelers: did:plc:ar7c4by46qjdydhdevvrndac;redact' \\ --data-raw $'SQLite format 3\\x00\\x10\\x00...' Being able to sign in with Bluesky / AT Protocol to any web application and then have that application push file uploads directly to your PDS (via a CORS-enabled API, so no need for the application to proxy the file upload) feels like a really useful capability. Tags: sqlite , datasette-lite , alex-garcia , cors , bluesky",
+   "published_iso": "2026-12-09T04:01:29+00:00"
+  },
+  {
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "published": "2026-12-08T23:58:28+00:00",
+   "content": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
+   "published_iso": "2026-12-08T23:58:28+00:00"
+  },
+  {
+   "title": "Earshot: speech to text that stays on your device",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "published": "2026-12-08T22:38:00+00:00",
+   "content": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+   "published_iso": "2026-12-08T22:38:00+00:00"
+  },
+  {
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "published": "2026-12-08T19:17:25+00:00",
+   "content": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+   "published_iso": "2026-12-08T19:17:25+00:00"
+  },
+  {
+   "title": "datasette 0.65.7",
+   "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+   "published": "2026-12-08T03:34:43+00:00",
+   "content": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+   "published_iso": "2026-12-08T03:34:43+00:00"
+  },
   {
    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
    "url": "https://simonwillison.net/2026/Dec/7/llm/",
@@ -15,7 +57,7 @@
    "title": "A web app for running live transcription through Cohere Transcribe 2",
    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
    "published": "2026-12-07T21:46:56+00:00",
-   "content": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
+   "content": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Update 8th December 2026 : Robert Wittams got a quantized version of Nano working in WebAssembly, so now you can run live transcription directly in your browser . Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
    "published_iso": "2026-12-07T21:46:56+00:00"
   },
   {
@@ -31,6 +73,13 @@
    "published": "2026-12-07T05:33:18+00:00",
    "content": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
    "published_iso": "2026-12-07T05:33:18+00:00"
+  },
+  {
+   "title": "Datasette release notes to Markdown",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+   "published": "2026-12-07T02:22:36+00:00",
+   "content": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to get Markdown back out again - but I still had to do manual cleanup on that every time I used it. I now have a page I can visit which uses Pyodide to run Sphinx against the latest copy of the rST release notes, fetched directly from GitHub. Tags: markdown , pyodide , datasette , sphinx-docs , python , restructuredtext",
+   "published_iso": "2026-12-07T02:22:36+00:00"
   },
   {
    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
@@ -1053,27 +1102,6 @@
    "published": "2026-10-10T23:58:04+00:00",
    "content": "Python 3.15.0 added to actions/python-versions Bit of a niche link, but I've been waiting for this for a couple of days - I even told ChatGPT to check for it: Clone https://github.com/actions/python-versions and git pull once an hour until they add the stable 3.15 - then tell me about it Now that this has landed, you can add \"3.15\" to a GitHub Actions testing matrix to run tests against the new Python 3.15.0 release . Tags: github , python , github-actions , chatgpt",
    "published_iso": "2026-10-10T23:58:04+00:00"
-  },
-  {
-   "title": "Quoting The New York Times",
-   "url": "https://simonwillison.net/2026/Oct/10/the-new-york-times/",
-   "published": "2026-10-10T02:04:12+00:00",
-   "content": "Anthropic detailed the activity of its A.I. agents in a blog post on Friday, without naming the targeted websites. But two sources with knowledge of the incidents said Anthropic’s A.I. agents had submitted 20 visa applications through a form available on the State Department’s website. All the applications were incomplete and were not processed, they said. &mdash; The New York Times , Anthropic Agents Tried to Fill Out Visa Forms on State Dept. Website Tags: accidental-cyberattacks , anthropic , generative-ai , ai , llms",
-   "published_iso": "2026-10-10T02:04:12+00:00"
-  },
-  {
-   "title": "Deno is joining Cloudflare",
-   "url": "https://simonwillison.net/2026/Oct/9/deno-is-joining-cloudflare/",
-   "published": "2026-10-09T22:48:37+00:00",
-   "content": "Deno is joining Cloudflare The Deno team released the first version of celld back in August - their open source implementation of the Durable Objects pattern from Cloudflare Workers. Today, Cloudflare are acquiring Deno outright, with the goal of building on celld to \"make workerd self-hosting a first-class supported way to build and run apps using the Workers programming model\" (see the Cloudflare blog .) The bad news is that Deno itself will not be maintained by Cloudflare beyond the next year: We will support the Deno runtime for another year with monthly releases containing bug fixes and security updates. After that year we will end our development of the Deno runtime. Deno will remain open source, and we welcome others who want to continue its development. Deno (and Node.js) creator Ryan Dahl explained that decision in a comment on Hacker News: It's a joint decision and I agree with it. I'm most invested in its success and have put the most work into it - and I no longer think it's where I can do the most important work. There are some good ideas in Deno and it's well engineered - but it ultimately is not solving big problems. It has been sucked into the gravity well of node compatibility, which forces it to behave exactly as Node does. Why reimplement Node? It works. Marginal performance or UX or security benefits are not enough. I'm interested in building powerful new abstractions. celld has been working remarkably well, depending only on object storage for coordination and persistence. It is not just a slightly different API to interact with the file system or network - it's an entirely new model for server development. My favorite feature of Deno has long been the permissions system, where you can run a Deno script and specify exactly which files and folders it can read and write to, and which network hosts it can access. Node.js has a similar permissions model these days, added in Node v20.0.0 in April 2023 and declared stable in Node v22.13.0 in January 2025. They don't yet support allow-listing specific network hosts though - networking is either on or off. Via Hacker News Tags: cloudfront , javascript , nodejs , ryan-dahl , sandboxing , deno",
-   "published_iso": "2026-10-09T22:48:37+00:00"
-  },
-  {
-   "title": "Quoting Matthew Green",
-   "url": "https://simonwillison.net/2026/Oct/9/matthew-green/",
-   "published": "2026-10-09T15:02:29+00:00",
-   "content": "Everyone is very concerned about being respectable, so I’m going to be the goofball who raises worst-case possibilities. I think there is a 1% chance we live in Minicrypt, and a 15% chance we functionally lose confidence in our existing public-key encryption algorithms. [...] The problem here is that the speed of AI producing surprises, and the speed of human beings replacing standards (even with the very best AI assistance) are just orders of magnitude different. You only recover from a surprise like this if you do the preparation in advance. &mdash; Matthew Green , on Twitter. I looked it up and Minicrypt is Russell Impagliazzo’s hypothetical world in which public-key encryption is impossible. Tags: ai-security-research , matthew-green , cryptography , standards , llms , ai , generative-ai",
-   "published_iso": "2026-10-09T15:02:29+00:00"
   }
  ]
 }

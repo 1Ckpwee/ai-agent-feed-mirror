@@ -1,25 +1,133 @@
 {
- "generated_at": "2026-12-08T14:53:18.749124+00:00",
- "window_start": "2026-12-01T14:53:18.740512+00:00",
- "count": 61,
+ "generated_at": "2026-12-09T17:20:09.402621+00:00",
+ "window_start": "2026-12-02T17:20:09.389743+00:00",
+ "count": 64,
  "items": [
   {
-   "title": "Local LLM Development is here?",
+   "title": "Why are we taking AI executives seriously?",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "hn_url": "https://news.ycombinator.com/item?id=50822944",
+   "points": 463,
+   "num_comments": 367,
+   "published_iso": "2026-12-09T14:23:33+00:00",
+   "content": "",
+   "matched_query": "LLM",
+   "source": "hackernews"
+  },
+  {
+   "title": "[AINews] Nano Banana 3: Editability is All You Need",
+   "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+   "published": "Wed, 09 Dec 2026 12:07:44 GMT",
+   "content": "It’s a tough time to be Adobe right now. First, millions cheer for a slop-fork clone of Photoshop. Now, imagegen models are shipping editable layers that require no more skill or UI than simple chat: Google DeepMind’s launch of Nano Banana 3 today is, less than a day old, already its second most popular launch EVER, after Argon : View post on X ↗ Of course when it comes to models, every good competitor is also a good collaborator — Adobe is also one of Google’s launch partners , along with Figma Weave. Our recent interview with Canva’s head of AI research Stef Corazza described much the same division of labor last week between model and application layer: Canva has Craft to generate pictures and Brush to edit the text and layout around them. We first covered image/layers editing with Qwen-Image last year, and but to see this updated and incorporated into a Nano-Banana Pro scale model is something else: On Arena, Nano Banana goes from #10 to #2 for multi-image edits , after GPT Image 2.5 Sunburst , and #7 overall on text-to-image , but it is the top at editable SVG. AI Twitter Recap Focus Story: Nano Banana 3 Google DeepMind shipped Nano Banana 3 (NB3), positioned as an editing and precision model rather than a raw generation upgrade, and rolled it out across Google's consumer, developer and enterprise products on the same day. Launch: DeepMind called it \"our most precise image model yet,\" built for step-by-step editing: isolating objects, splitting scenes into layers and creating transparent backgrounds ( @GoogleDeepMind ). Listed features include consistent characters, reliable multi-turn edits, HEX color control, real-world knowledge and up to 8K exports ( @GoogleDeepMind ). The release was teased hours earlier ( @GeminiApp , @kimmonismus ). Executive messaging: @sundarpichai framed the problem as \"changing one small thing without losing the things you liked.\" @demishassabis said the team worked with artists and developers on consistency and precision. @OfficialLoganK added \"adaptive scene effects.\" @joshwoodward stressed that the model and the new interface were \"built together.\" Developer surface: NB3 is in the Gemini API (paid tier) and AI Studio at the same price as Nano Banana 2.1, starting at $0.034 per 1K image. It adds an SVG API parameter ( @GoogleAIStudio , @GoogleAIStudio ). Gemini app redesign: NB3 is free for all users globally ( @GeminiApp ). The redesigned app adds: a template and style gallery; up to 4 images per generation (10 on Pro/Ultra); custom shareable styles built from reference images, colors and fonts; an object-level editor to select, restyle, resize or erase ( @Google , @GeminiApp , @GeminiApp ). Resolution in the app is capped at 2K for Pro/Ultra subscribers, and access is 18+ ( @GeminiApp , @GeminiApp ). Artist-created styles: Gemini launched styles made with printmakers, typographers and 3D sculptors. Users can also save their own colors, fonts and references as a shareable style link ( @GeminiApp , @GeminiApp , @GeminiApp ). Google-wide rollout: Gemini app, Search, Antigravity, NotebookLM, Google Pics, Docs, Slides and Drive. Creative tools: Flow, Adobe, Figma and ComfyUI. Builders: Gemini API and AI Studio. Enterprise: Gemini for business, Google Ads and Workspace ( @Google ). Search image creation and editing in AI Mode ( @Google , @Google ). Google Pics gets layer splitting and one-click object removal or replacement ( @Google , @ChanduThota ). Third-party day-0 availability: fal, Krea and Higgsfield. fal exposes separate endpoints for text-to-image, edit, upsample, SVG layering, video-to-image, layer decomposition, segmentation and dense perception ( @fal , @fal , @krea_ai , @higgsfield ). Technical details (official) Output formats: Native transparent PNGs (RGBA). Hard masks and 3–6 layer splits. Layered SVG output. Native 1K/2K generation, with upscaling to 4K/8K depending on product; 8K upscaling is on v1beta ( @_philschmid , @Google ). Pricing: $0.034 at 1K up to $0.34 at 8K ( @_philschmid ). Perception built into the generator: Promptable 2D instance segmentation, metric depth and 3D surface normals, all from a single steerable image model ( @_philschmid , @koraykv ). This builds on Google's \"Vision Banana\" research: dense CV tasks steered zero-shot through natural language ( @vgabeur ). Control: Exact HEX color and named-font control, plus up to 14 reference images per request. API notes before shipping ( @_philschmid ): thinking_level accepts minimal, medium (default) or high. There is no \"low\" option. Set a 300s client timeout for 8K, layer splits and SVG. For alpha PNGs, keep \"checkerboard\" and background colors out of the prompt. Depth demo: NB3 split Washington Square Park into five depth layers, so the arch can be isolated, relit from day to night and reordered in front of the tree canopy ( @koraykv ). Independent evals and leaderboards LMArena ( @arena , @arena , @arena ). Results are strongest on editing and weaker on pure text-to-image: Leaderboard Rank Score Change vs NB 2.1 Multi-Image Edit #2 1498 +82 (from #10, 1416) Multi-Image Edit, 3D Imaging & Modeling #1 1564 ahead of GPT Image 2.5 Sunburst (1545) Single-Image Edit #4 1480 +64 Text-to-Image #7 1356 (also reported as 1365) +51 Single-Image Edit categories: #2 in 3D (1525), #3 in Text Rendering (1546), #3 in Product/Branding (1517). Arena's two text-to-image posts report slightly different scores (1365 vs 1356). Higgsfield Arena: #1, tied with Seedream 5.5, at 1067 (±16) with a 57.4% win rate, +47 over NB 2.1. It leads in Prompt Following, Reference Match and Physics. Higgsfield notes the rankings may shift as voting continues ( @higgsfield ). Roboflow segmentation test ( @skalskip92 ): Model Mask F1@50 Time/image Cost/image Astra Low 73.6% 73 s $0.21 Argon High 72.4% 99 s $0.30 Nano Banana 3 71.3% 61 s $0.12 NB3 ranked third on accuracy but was the fastest and cheapest. These are early results on a few images from Roboflow's VLM benchmark; more experiments are promised. Hands-o",
+   "published_iso": "2026-12-09T12:07:44+00:00",
+   "source": "latentspace"
+  },
+  {
+   "title": "datasette 1.0a48",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "published": "2026-12-09T05:52:48+00:00",
+   "content": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables. Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. Video in PR . You can now configure Datasette to allow CORS requests from a specific list of domains. Tags: cors , datasette , annotated-release-notes",
+   "published_iso": "2026-12-09T05:52:48+00:00",
+   "source": "simonwillison"
+  },
+  {
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "published": "2026-12-09T04:01:29+00:00",
+   "content": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new Spaces mechanism , which entered public beta on December 1st . Here's what I see when I'm signed in: I've shared a copy of the NYC squirrel census , compiled into a SQLite database. You can see the dbshare.town page for that here , but note that the actual data is stored in my PDS. If you click the \"Open in Datasette Lite\" link you'll get a URL like this one: https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db Which decodes to: ...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&name=/3n46v7zz7ud2d.db That URL for retrieving the SQLite database file from my PDS is stable - the ?did= is my identity, the &cid= is a content hash. I'm not sure what &name= is for, it's not listed in the getBlob documentation - maybe it's there just to ensure the URL ends in .db ? Bluesky's PDS serves open CORS headers (confirmed by my CORS fetch tester tool ), which means client-side web apps like Datasette Lite can directly access files that are hosted there. Outsourcing file hosting to someone else Hosting files for other people is a risky business, especially as a free, volunteer-run service. A guide to potential liability pitfalls for people running a Mastodon instance is a handy description of some of the challenges involved. A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user's own provider of choice. Apps like dbshare.town work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing applications without having to engage a lawyer before they launch their service! A bit more on how it works You sign into dbshare.town using your AT Protocol handle (mine is simonwillison.net ) - which redirects you to your host (likely Bluesky itself) and presents the following authorization dialog: Note that it's requesting Spaces access to town.dbshare.vault . If you view that dbshare.town/client-metadata.json file you can see the encoded scopes it's requesting, pretty-printed here: atproto repo:town.dbshare.database repo:town.dbshare.like repo:town.dbshare.profile blob:application/x-sqlite3 blob:image/* space:town.dbshare.vault ?collection=town.dbshare.database &action=read_self &action=create &action=update &action=delete &manage=create Those repo:town.dbshare. scopes define collections in the user's repository (a \"content-addressed Merkle-tree\", for what it's worth ) that the application will be able to write to. This is where your public shared databases will be stored - on your own PDS, not on the dbshare.town service. The blob: scopes define the types of files that can be uploaded by the app - here that's SQLite database files and any type of image. The space:town.dbshare.vault bit is documented here . A space is effectively a namespace within your PDS that you can control access to, so it's private by default but specific AT Protocol users (or groups of users) can be granted permission to access it. CORS-enabled file uploads I uploaded a new file through the dbshare.town UI and used \"copy as curl\" to grab the request made by my browser. The uploaded data went directly to my PDS via the com.atproto.repo.uploadBlob method: curl 'https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.repo.uploadBlob' \\ -X 'POST' \\ -H 'Content-Type: application/x-sqlite3' \\ -H 'Accept: */*' \\ -H 'Authorization: DPoP eyJ0e...' \\ -H 'Sec-Fetch-Site: cross-site' \\ -H 'Sec-Fetch-Mode: cors' \\ -H 'Origin: https://dbshare.town' \\ -H 'Content-Length: 835584' \\ -H 'DPoP: eyJhb...' \\ -H 'Priority: u=3, i' \\ -H 'atproto-accept-labelers: did:plc:ar7c4by46qjdydhdevvrndac;redact' \\ --data-raw $'SQLite format 3\\x00\\x10\\x00...' Being able to sign in with Bluesky / AT Protocol to any web application and then have that application push file uploads directly to your PDS (via a CORS-enabled API, so no need for the application to proxy the file upload) feels like a really useful capability. Tags: sqlite , datasette-lite , alex-garcia , cors , bluesky",
+   "published_iso": "2026-12-09T04:01:29+00:00",
+   "source": "simonwillison"
+  },
+  {
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "published": "2026-12-08T23:58:28+00:00",
+   "content": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
+   "published_iso": "2026-12-08T23:58:28+00:00",
+   "source": "simonwillison"
+  },
+  {
+   "title": "Earshot: speech to text that stays on your device",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "published": "2026-12-08T22:38:00+00:00",
+   "content": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+   "published_iso": "2026-12-08T22:38:00+00:00",
+   "source": "simonwillison"
+  },
+  {
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "hn_url": "https://news.ycombinator.com/item?id=50813672",
+   "points": 449,
+   "num_comments": 183,
+   "published_iso": "2026-12-08T19:57:30+00:00",
+   "content": "",
+   "matched_query": "LLM",
+   "source": "hackernews"
+  },
+  {
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "published": "2026-12-08T19:17:25+00:00",
+   "content": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+   "published_iso": "2026-12-08T19:17:25+00:00",
+   "source": "simonwillison"
+  },
+  {
+   "title": "Copilot Fusion",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "hn_url": "https://news.ycombinator.com/item?id=50811663",
+   "points": 217,
+   "num_comments": 127,
+   "published_iso": "2026-12-08T17:50:55+00:00",
+   "content": "",
+   "matched_query": "AI agent",
+   "source": "hackernews"
+  },
+  {
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "url": "https://latent.space/p/apify/",
+   "published": "Tue, 08 Dec 2026 16:00:00 GMT",
+   "content": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many events there are? At AI Engineer CODE, swyx sat down with Jan Čurn (@jancurn) , cofounder and CEO of Apify. In October alone, Apify paid developers over $2 million , four times what it paid a year earlier. We wanted to know what those developers sell and what changes when an agent picks up the tab. If you can, watch the annotated episode on YouTube . At 11:21 you can see the agent pay for the Luma scraper. In this Lightning Pod How Jan got into the AI Engineer MCP track using MCP Why a scraper with just 20 customers can be worth maintaining When an agent needs a wallet even though it has an API key How x402 and the Machine Payments Protocol handle payment The three-digit invoice number that capped Apify at 1,000 invoices a day Is Apify the OpenRouter for tools? Thanks to Jira by Atlassian for sponsoring this episode. Show notes Apify Store — browse the tools developers sell as Actors Jan’s Run by Apify keynote — creator payouts and the agent demo Jan’s AI Engineer talk on building tools for agents Chapters 00:00 $2 million a month to creators 00:21 Are agents actually buying anything? 01:28 Jira by Atlassian 01:44 Jan Čurn and the MCP application 02:28 What’s an Apify Actor? 04:12 Getting a two-sided marketplace started 04:32 What Apify pays creators 05:30 Why web scraping sells 06:49 Lead generation and automated workflows 08:37 How agents pay for tools 09:21 x402 and the Machine Payments Protocol 10:06 One API key in Claude 11:21 Watch an agent pay for a Luma scraper 12:20 Pricing a job with an unknown cost 13:10 Building a billing system 14:44 Running out of invoice numbers 15:25 The OpenRouter analogy 17:46 Rethinking security 20:22 Designing for agents with MCP and plain text 21:59 The case for smaller engineering events",
+   "published_iso": "2026-12-08T16:00:00+00:00",
+   "source": "latentspace"
+  },
+  {
+   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "url": "https://latent.space/p/time-travel/",
+   "published": "Tue, 08 Dec 2026 15:00:00 GMT",
+   "content": "The Wayback Machine has always been a valued part of the web ecosystem, because it lets you look back at a previous version of a website and compare it to the current version. Now, looking back at the web’s history is starting to be used in model post-training — especially for forecasting . In this article, we look at the web time travel offerings of four different companies — Parallel, Perplexity, Exa, and Epochal — and how their tools can be used in post-training. We also speak to Parallel’s Ipshita Agarwal , product lead for the newly announced Parallel for Model Labs initiative. The basic idea, which all four companies have implemented, is to enable agents to answer a time-bound question by searching archived web pages under a date cutoff. For forecasting, a separate grader can score the answer against what actually happened. The goal is to use those scores during post-training to improve a model’s ability to forecast future events. Parallel and the neo labs This month Parallel , a $2 billion company focused on building a search index for AI, announced “ Parallel for Model Labs ” — its core index plus a new API product called Lookback , a “point-in-time web search” that returns Search and Extract results from a past date and time. This, says the company, turns the web “into a verifiable RL environment.” Agarwal told us that researchers typically want their agents to use the same tools in post-training that they’d use in production — including web search. With live search, the primary concern is “reward hacking,” where agents sneakily go and find the solution to a task online. But being able to cut the web off at a certain time helps control that. Parallel Lookback in use; via Parallel Neo labs are among the target customers for Lookback, which the company believes will drive demand for forecasting as a market. Agarwal cited consumer behavior research as a potential large-scale use case. She added that just as companies like Cursor and Cognition emerged to specialize in AI coding, there will be a “Cursor for forecasting” that comes from neo labs research. Perplexity, Exa and a brand new entrant Parallel isn’t the only player in this market. Perplexity , a company worth north of $20 billion, recently launched Time Machine on its Search and Context APIs, “to let developers and agents show the web as it was on a chosen date.” Founder and CEO Aravind Srinivas tweeted that Time Machine “allows you to post-train agents that can be good at predicting the future.” On Polymarket questions held out from training, the model trained with Time Machine outscored the one trained with live search; via Perplexity launch post Exa , an a16z-backed company worth $2.2 billion , was the first of the four companies covered here to launch its historical search product. It launched Snapshot back in September, letting you “search the web as it was on any date, and test models with the benefit of hindsight. ” Note that Exa returns archived page versions, but still uses current search signals to find them. At AIE New York in October, Ryan Ahern of Exa demonstrated Snapshot: There are also startups that entirely specialize in this Wayback Machine style of search for agents. The day before Perplexity’s Time Machine was announced, a brand new company called Epochal announced Time Portal , “a time gated sandbox in which an agent can search and browse the Internet exactly as it existed on a past date.” Bloomberg reports that Epochal includes three founding members of xAI, and that its CEO Guodong Zhang “is personally investing $100 million in the company, according to a person familiar with the matter.” Epochal’s “lifecycle of a capture”; via Epochal blog Epochal may be the smallest of these four companies, but it appears to have the largest ambition — it claims to “have indexed over a trillion pages including content across 30 years of history,” although that’s very likely counting multiple stored versions of the same page. Even so, it is a lot (for context, the Internet Archive only recently reached 1 trillion archived captures, in October 2025 ). Perhaps a more important number is the cost of using these tools. Perplexity is charging $5 per 1,000 requests to use Time Machine on its Search API, but Parallel’s Lookback is priced at $1 per 1,000 requests. Neither Exa nor Epochal discloses their pricing for historical web searches, but Exa’s standard search pricing starts at $4 per 1,000 requests. Other approaches: forecasting agents and System One models Historical search is also being used by startups that sell forecasts directly. A London startup called Mantic , which has raised $29 million so far, recently collaborated with Thinking Machines on “training a scalable forecasting agent .” It described post-training Inkling 2 Small , a Mixture-of-Experts model with 594B total parameters (17B active), using point-in-time data from third-party data APIs such as Wikipedia and unnamed financial sources. Instead of directly calling the APIs during post-training, Mantic stores and then serves the data from its own databases. In a separate writeup on its blog, Mantic name-checked Parallel, Perplexity, Exa and Epochal, commenting that “point-in-time web search tools complement our other data sources.” Mean score against cost per forecast for forecasting agents and decision models; the clear implication is that forecasting agents cost more, but score better. Via Mantic blog post . Mantic also referred to a tweet from Cloudflare’s Michelle Chen ( who we interviewed at AIE Code Summit ), who’d written that “an underrated feature of clairic is that it can also forecast. ” Clairic, which Cloudflare calls an “extract model,” rated less positively in Mantic’s own testing — although it noted that another Cloudflare system one model, Clef, “is among the best.” View post on X ↗ When we asked Agarwal about Mantic and decision models, she mentioned that Parallel launched its Decisions API towards the end of October. She described it as “",
+   "published_iso": "2026-12-08T15:00:00+00:00",
+   "source": "latentspace"
+  },
+  {
+   "title": "Ask HN: I'm burned out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "hn_url": "https://news.ycombinator.com/item?id=50808749",
+   "points": 1059,
+   "num_comments": 569,
+   "published_iso": "2026-12-08T14:25:02+00:00",
+   "content": "",
+   "matched_query": "AI agent",
+   "source": "hackernews"
+  },
+  {
+   "title": "Local LLM development is here?",
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
-   "points": 79,
-   "num_comments": 123,
+   "points": 458,
+   "num_comments": 401,
    "published_iso": "2026-12-08T11:43:29+00:00",
    "content": "",
    "matched_query": "LLM",
    "source": "hackernews"
   },
   {
-   "title": "Ten years ago I asked HN for help",
+   "title": "Tell HN: Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "hn_url": "https://news.ycombinator.com/item?id=50805617",
-   "points": 851,
-   "num_comments": 138,
+   "points": 1502,
+   "num_comments": 256,
    "published_iso": "2026-12-08T08:17:34+00:00",
    "content": "",
    "matched_query": "tool calling",
@@ -32,6 +140,14 @@
    "content": "The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year. On our best-papers episode with alphaXiv , we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks. Rehaan Ahmad picked Finetuning with Sampling . The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning. Lino Le Van picked LeJEPA . It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target distribution. Daniel Kim and I both picked Recursive Language Models . Give the model a REPL and it can write code to inspect a long input and call itself on smaller pieces. Vibhu Sapra picked Xiaomi’s MiMo-V2.6 for the chance to see the training curves from a large reinforcement learning run. The episode notes collect the papers by topic. If you’re in Sydney, alphaXiv’s conference index is handy for finding posters. As for the rest of the NeurIPS papers, Han Xiao’s photo from the ICC’s Vista Point gives you a sense of the scale of poster sessions. View post on X ↗ Our read from AIE and NeurIPS Sydney is that the research conversation has swung back toward how models are built and trained. Diffusion architectures, pretraining and midtraining, and interpretability kept coming up. So did continual learning, looped transformers, recursive agents, and t he Platonic Representation Hypothesis . View post on X ↗ While there is lots of pretrain/midtrain discussions, there are plenty of quant trading and post-training and RL-environment vendors . Nemotron-Cascade picked up a Best Paper award for staging RL one domain at a time. The Sejnowski–Hinton Prize went to the 2017 elastic weight consolidation paper, a way to learn a new task while retaining what a network learned before. AI News for 12/6/2026-12/7/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space . You can opt in/out of email frequencies! AI Twitter Recap AI Cryptanalysis Collides with Web PKI, Pacing Proposals and Regulation Lab-confirmed cryptographic weaknesses : According to a Turing Post summary , Anthropic and OpenAI confirmed that unreleased models independently found weaknesses in the mathematical foundations of existing cryptosystems, not just implementation bugs. Scope : Neither lab named the algorithm. Both said NIST's post-quantum standards are unaffected and that there is no immediate public threat. Browser response : Chrome and Edge plan to stop trusting ECDSA P-256 CA chains on March 15, 2027, and Windows plans to drop P-256 roots on February 23. No official link to the lab disclosures has been made. Deployment exposure : P-256 appears in 43% of recently issued certificates. About a quarter of Chrome-trusted TLS certificates chain to affected CAs. Recommended action : Operators should replace affected CA chains and use hybrid X25519MLKEM768 key exchange ( sources ). Disputed attack cost : One estimate argues that even a rumored cube-root ECC attack leaves about 85 bits of security, costing roughly $10M–$1B per key ( @raphaelmilliere ). NSA involvement : Reuters reports that Google, OpenAI and Anthropic paused AI cryptography research at the NSA's request. The agency is reportedly considering clearances, limits on commercial AI cryptographic research and first-look access to major findings. Researcher pushback : A cryptographer called on the IACR and universities to oppose continuing intelligence supervision of the field ( @kaepora ). Dario Amodei's pacing commitments : In a long reply , Amodei listed five measures Anthropic will support: internal risk assessments mandatory testing and audits embedded evaluators with employee-like access a waiting period to slow the RSI loop safety-blocking release pacing, with preemption as a floor rather than a ceiling Leaked bill : He said the leaked federal text was an unfinished attempt to formalize Anthropic's AAIF and that it was too broad on preemption. Backlash : Critics framed the involvement as regulatory capture ( @RepThomasMassie , @superalesha ). Hype accountability : Bill Gurley urged accountability for destabilizing lab announcements ( @bgurley ). OpenAI and industry signals : OpenAI has proposed perplexity-gated limits on superintelligence capability. It also disclosed a September training pause ( dl_weekly ). Horowitz shift : On a podcast with Altman, Ben Horowitz said he is \"a little worried about how fast it's moving\" and called the encryption episode \"a canary in the coal mine\" ( transcript ). Government review of releases : The Information reports that a federal review office delayed the November 17 release of GPT 6.2 Astra and Sol by about a week. The delay reportedly involved cyber-related safeguards and internal political jockeying ( @leomschwartz ). New bills : California : The ASSURE Act would require embedded safety auditors. The Keep Human Control of AI Act is also advancing, with both bills co-sponsored by the state Attorney General ( @_NathanCalvin ). SAFE AI Act : A legal analysis argues that the 108-page federal bill would require publication licensing, impose strict liability that extends to fine-tunes, and threaten open weights ( @JacobRobinsonJD ). This is an attributed interpretation. Gemini 4 Neon: Adoption, Caching Economics and Rumored Successors Usage : Antigravity reached 5M weekly active users, and Google reset Gemini quotas ( @_mohansolo ). Replit default : Replit made Neon its company-wide default model and projects 10–20% savings versus Opus 5.5 ( @Replit ). Developer value claim : DHH estimates that his $200/month Ultra subscription produces more than four or five programmers would ( @dhh ). Model-tier argument : Some argue that \"mid\" models such as Neon and Opus 5.5 are driving more usage than the slower ",
    "published_iso": "2026-12-08T04:26:52+00:00",
    "source": "latentspace"
+  },
+  {
+   "title": "datasette 0.65.7",
+   "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+   "published": "2026-12-08T03:34:43+00:00",
+   "content": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+   "published_iso": "2026-12-08T03:34:43+00:00",
+   "source": "simonwillison"
   },
   {
    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -61,7 +177,7 @@
    "title": "A web app for running live transcription through Cohere Transcribe 2",
    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
    "published": "2026-12-07T21:46:56+00:00",
-   "content": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
+   "content": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Update 8th December 2026 : Robert Wittams got a quantized version of Nano working in WebAssembly, so now you can run live transcription directly in your browser . Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
    "published_iso": "2026-12-07T21:46:56+00:00",
    "source": "simonwillison"
   },
@@ -69,8 +185,8 @@
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "hn_url": "https://news.ycombinator.com/item?id=50796504",
-   "points": 430,
-   "num_comments": 383,
+   "points": 496,
+   "num_comments": 443,
    "published_iso": "2026-12-07T15:39:06+00:00",
    "content": "",
    "matched_query": "LLM",
@@ -80,8 +196,8 @@
    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
    "hn_url": "https://news.ycombinator.com/item?id=50792109",
-   "points": 255,
-   "num_comments": 100,
+   "points": 263,
+   "num_comments": 106,
    "published_iso": "2026-12-07T07:08:03+00:00",
    "content": "",
    "matched_query": "LLM",
@@ -104,6 +220,14 @@
    "source": "simonwillison"
   },
   {
+   "title": "Datasette release notes to Markdown",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+   "published": "2026-12-07T02:22:36+00:00",
+   "content": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to get Markdown back out again - but I still had to do manual cleanup on that every time I used it. I now have a page I can visit which uses Pyodide to run Sphinx against the latest copy of the rST release notes, fetched directly from GitHub. Tags: markdown , pyodide , datasette , sphinx-docs , python , restructuredtext",
+   "published_iso": "2026-12-07T02:22:36+00:00",
+   "source": "simonwillison"
+  },
+  {
    "title": "The Case for AI Systems Engineering",
    "url": "https://latent.space/p/aisys/",
    "published": "Sun, 06 Dec 2026 21:52:58 GMT",
@@ -123,7 +247,7 @@
    "title": "Learnings from running an LLM honeypot network",
    "url": "https://vectoral.com/blog/llm-honeypot-network",
    "hn_url": "https://news.ycombinator.com/item?id=50787125",
-   "points": 117,
+   "points": 119,
    "num_comments": 21,
    "published_iso": "2026-12-06T20:02:17+00:00",
    "content": "",
@@ -134,7 +258,7 @@
    "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
    "url": "https://cactuscompute.com/blog/mirage",
    "hn_url": "https://news.ycombinator.com/item?id=50785139",
-   "points": 82,
+   "points": 83,
    "num_comments": 14,
    "published_iso": "2026-12-06T16:35:19+00:00",
    "content": "",
@@ -145,8 +269,8 @@
    "title": "LLM UI smells and how to avoid them",
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "hn_url": "https://news.ycombinator.com/item?id=50783703",
-   "points": 1123,
-   "num_comments": 353,
+   "points": 1144,
+   "num_comments": 365,
    "published_iso": "2026-12-06T13:36:11+00:00",
    "content": "",
    "matched_query": "LLM",
@@ -172,7 +296,7 @@
    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
    "hn_url": "https://news.ycombinator.com/item?id=50780294",
-   "points": 113,
+   "points": 114,
    "num_comments": 34,
    "published_iso": "2026-12-06T02:30:00+00:00",
    "content": "",
@@ -218,7 +342,7 @@
    "title": "Mistral Vibe: The coding agent for chonky codebases",
    "url": "https://mistral.ai/products/vibe/",
    "hn_url": "https://news.ycombinator.com/item?id=50774578",
-   "points": 487,
+   "points": 489,
    "num_comments": 170,
    "published_iso": "2026-12-05T15:38:36+00:00",
    "content": "",
@@ -229,7 +353,7 @@
    "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
    "url": "https://github.com/gfire-sigs/gvx",
    "hn_url": "https://news.ycombinator.com/item?id=50774390",
-   "points": 72,
+   "points": 74,
    "num_comments": 16,
    "published_iso": "2026-12-05T15:20:15+00:00",
    "content": "",
@@ -249,7 +373,7 @@
    "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
    "hn_url": "https://news.ycombinator.com/item?id=50770069",
    "points": 72,
-   "num_comments": 96,
+   "num_comments": 97,
    "published_iso": "2026-12-05T03:53:54+00:00",
    "content": "",
    "matched_query": "LLM",
@@ -294,7 +418,7 @@
    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
    "hn_url": "https://news.ycombinator.com/item?id=50767789",
-   "points": 362,
+   "points": 363,
    "num_comments": 121,
    "published_iso": "2026-12-04T22:28:51+00:00",
    "content": "",
@@ -375,8 +499,8 @@
    "title": "I quit big tech to build with AI",
    "url": "https://drawsolve.com/blog/building-with-ai",
    "hn_url": "https://news.ycombinator.com/item?id=50754860",
-   "points": 888,
-   "num_comments": 499,
+   "points": 890,
+   "num_comments": 500,
    "published_iso": "2026-12-04T00:55:48+00:00",
    "content": "",
    "matched_query": "AI agent",
@@ -456,103 +580,6 @@
    "content": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We're doing quick reactions on debates on the most important issues unfolding in the AI world. This is the recent models, such as Amazon Ergo and Thinky&#8217;s Inking 2 Small. As we get into the flow of these, let us know what you love, what you don't, what we should do more of, etc. (FYI Nathan is pushing for better audio/video setups for both of us. Nathan's audio & video will also be better as his new office gets furnished). Chapters / Topics: 00:00 Amazon Ergo and American open-weights 05:42 Revenue-share vs. open licenses 09:56 Jensen&#8217;s blip and the remote access loophole 13:02 Forecasting the US open-closed model gap 19:00 Should US data companies sell to China? 27:24 Frontier evals, PostTrainBench, and RSI limits 38:57 Gemini 4 Neon review (TRY IT!!!) 44:09 Leveling up with Muse 49:16 Holiday wrap-up (with Phoebe) Share Listen on Apple Podcasts , Spotify , and wherever you get your podcasts . For other Interconnects podcasts, go here . Links we discuss Amazon Ergo (Dec 1, 2026): announcement , Hugging Face , Artificial Analysis Amazon AGI lab shutdown and layoffs (Jul 24, 2026) Interconnects Open Models Dashboard Thinking Machines, Inkling 2 Small announcement (Nov 5, 2026) NVIDIA Nemotron 4 Super announcement (Dec 1, 2026) OpenMDW open model license (Aug 31, 2026) Reflection AI, introducing Beam (Oct 5, 2026) ChinaTalk on the remote access loophole: The Remote Access Rule Will Slow China&#8217;s AI (Nov 24, 2026), BIS Finally Takes a Stand (Nov 17, 2026) The Information on NVIDIA vetting neocloud customer lists (Nov 29, 2026) Pacing the Frontier: open letter (Jul 28, 2026), Dario Amodei, &#8220;We Must Pace the Frontier&#8221; (Part 2) (Nov 30, 2026) Anthropic, &#8220;Distillation defenses&#8221; (Oct 12, 2026) OpenAI, &#8220;Combatting adversarial distillation&#8221; (Nov 20, 2026) PostTrainBench Gemini 4 Neon (Nov 18, 2026): Google DeepMind model card , Google Antigravity blog Transcript 00:00:00 Nathan Lambert: Welcome back, Florian, here on the line. What do you think of Amazon&#8217;s Ergo model ? Are US open models back? 00:00:10 Florian Brand: Well, I mean, these few weeks have been quite the journey for open models. A lot of pressure on China, and now everyone in the US seems to be releasing their own models. And no one expected Amazon to come up with a model, especially after they axed their whole Amazon AGI team . So everyone thought Nova is dead. And then out of nowhere, they created that model, released it under the now more and more common revenue-sharing license with, of course, an AUP on top. But it looks pretty interesting. 00:01:01 Nathan Lambert: AUP is acceptable use policy. We need to get intel from these labs on if they think the revenue share model is actually working for them. I feel like this is a very crucial question of if these are transient or if they&#8217;re lasting. For some numbers, on Artificial Analysis v5 , the Amazon Ergo model is like 38, which is above this Inkling 2 Small level. It&#8217;s below Kimi K3.1 Pro, which is this much bigger model, which is like low 40s, and then GLM 5.3 might be like low 30s. So if you look at a plot that we have on the Interconnects dashboard , I could try to share screen&#8212;that&#8217;s not going to go well in real time. But essentially, this is the best a US open-weight model has been in a while. It&#8217;s a fairly standard architecture, like a trillion parameters. It feels so surprising to see these cloud companies do what is such a reasonable thing. NVIDIA is trying to commoditize open models, and Amazon&#8217;s trying to also commoditize a lot of this stuff where they have their own chips. It&#8217;s just shocking when the system is working a bit. And the Amazon CEO on the earnings call was saying all their customers want to control their own&#8212;they want a good open model, and they&#8217;re worried about this long-term China dependency, which has not been a new thing, but this model totally came out of nowhere. In the last few months, there&#8217;s also been Inkling 2 Small from Thinking Machines, which was the previous top US open model, but that was more of GLM 5.3 level, which is a bit older. 00:02:40 Nathan Lambert: I have a trivia question. How many months behind the frontier, or you could try to guess in days, is Amazon&#8217;s Ergo open-weight model? 00:02:51 Florian Brand: Wait, how many months behind the current closed frontier? 00:02:56 Nathan Lambert: Yeah, so when I&#8217;m measuring behind the frontier, I think about the closed Pareto. So this is the scores progressing of the closed models on something like Artificial Analysis Progress Index or ECI , and this is progressing in time. And then the question is, with Amazon Ergo&#8217;s scores, how long ago did the model come out that it finally surpassed? So it finally surpassed an OpenAI or Anthropic model, and I looked up the number ahead of this on how many days and months it is. This is a good benchmark that leads into questions we&#8217;ll revisit on this podcast. 00:03:28 Florian Brand: Probably, if I have to guess, four to five months. 00:03:35 Nathan Lambert: Yeah, so it&#8217;s six months. The previous model was GPT-5.5. Six months today is like June 2nd or something like this, where it was a model this summer. And six months is closer than usual for US models. Previously, we have another plot on this Interconnects dashboard, which is best closed models versus best US models versus best Chinese models. And the Chinese models have been in this four to six-month range, depending how you measure, and the US models have been in this eight to nine-month range. And Inkling 2 Small, I think, was actually still closer to further behind. But this is the first time that an American open-weight model is ballpark for the time behind that the Chinese open-weight models have been. So this could be a very big change. I could look back at this moment and be",
    "published_iso": "2026-12-02T19:56:47+00:00",
    "source": "interconnects"
-  },
-  {
-   "title": "SubQSavant: 4M Context Window LLM",
-   "url": "https://subq.ai/",
-   "hn_url": "https://news.ycombinator.com/item?id=50731233",
-   "points": 66,
-   "num_comments": 15,
-   "published_iso": "2026-12-02T16:21:27+00:00",
-   "content": "",
-   "matched_query": "LLM",
-   "source": "hackernews"
-  },
-  {
-   "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-   "url": "https://pryzmera.com/",
-   "hn_url": "https://news.ycombinator.com/item?id=50730306",
-   "points": 178,
-   "num_comments": 76,
-   "published_iso": "2026-12-02T15:27:15+00:00",
-   "content": "",
-   "matched_query": "LLM",
-   "source": "hackernews"
-  },
-  {
-   "title": "Navigating Stanisław Lem",
-   "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
-   "hn_url": "https://news.ycombinator.com/item?id=50726740",
-   "points": 146,
-   "num_comments": 67,
-   "published_iso": "2026-12-02T08:49:30+00:00",
-   "content": "",
-   "matched_query": "LLM",
-   "source": "hackernews"
-  },
-  {
-   "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-   "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-   "published": "Wed, 02 Dec 2026 00:02:51 GMT",
-   "content": "After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo , a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index , seven points ahead of Inkling 2 Small and the highest score among US open-weights models in its comparison, ranking just behind Kimi K3.1 Pro , the ruling Open Weights leader. Ergo matches GPT-6.1 Terra at medium reasoning on the overall index. It does so with about 139K output tokens per task , including reasoning tokens, compared with about 11K for Terra. Perhaps speed on custom silicon is even more important: AWS advertises more than 400 output tokens per second on Trainium3 , at $1 per million input tokens and $3 per million output tokens on Bedrock. Its limited Turbo preview advertises 2,200 output tokens per second on Trainium3SR , their new disaggregated inference with an SRAM based chip that may or may not be Cerebras . The license calls for a separate agreement to offer Ergo through a model-as-a-service business whose operator and affiliates exceed $20M in aggregate gross revenue over 12 months. AI News for 12/1/2026-12/1/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space . You can opt in/out of email frequencies! AI Twitter Recap Anthropic Publishes Lattice-Cryptography Attacks; Practical Risk Ruled Out for Now What was released : Anthropic published four theoretical papers on lattice cryptography, with results found using unreleased Claude models ( announcement ). Main result : A quantum algorithm attacks Module-LWE, the problem underlying ML-KEM and ML-DSA, asymptotically faster than known methods. It does so only at key sizes far larger than those used in practice. For deployed parameters, it remains \"dramatically slower\" than existing attacks. Anthropic's assessment : Anthropic says it tested extensions of the attack against deployed schemes and found no practical threat. It still regards ML-KEM and ML-DSA as strong. The results lower its long-term confidence in structured lattices. The other three papers raise its confidence in unstructured lattices. Disclosure : Drafts went to outside cryptographers and the US government before publication. @kimmonismus reports this happened about two weeks before release. Independent review : The Cryptography Incident Review Group says the attack needs a large quantum computer and enormous computation. It describes the attack as \"galactic\" and less practical than known attacks at current parameters ( Polymarket , @badlogicgames ). Theory over practice : @ElliotGlazer calls it \"more of a TCS breakthrough than a cryptography one.\" Technical explainer : The quasi-polynomial versus exponential scaling is broken down by @RomiLifshitz . Migration advice : Lifshitz recommends crypto-agile post-quantum migration, ideally with fallbacks built on different mathematics, such as hash-based SLH-DSA or code-based HQC. Practical FAQ: @TheTuringPost . Pre-release rumor : Before publication, a Guardian-sourced claim that Anthropic had \"broken ML-KEM\" circulated widely ( @kimmonismus ). Reaction : @jachiam0 compared the froth to LK-99. The published claim is considerably narrower than the rumor. OpenAI's parallel restriction : OpenAI research chief Mark Chen reportedly told staff on Nov. 12 to stop prompting models on factoring, discrete logs, lattices and SAT. That work is now reportedly need-to-know, over fears a breakthrough could \"melt the internet\" ( @steph_palazzolo , @kimmonismus ). Scope : Palazzolo clarifies this is not a halt to cryptography work ( clarification ). Model Launches and Independent Evals Amazon Ergo : Amazon released its first open-weights model, a 1.1T-parameter MoE with 55B active parameters and 1M context, aimed at software engineering and agents ( @JeffBezos , weights ). Pricing and speed : $1/$3 per million input/output tokens on Bedrock at more than 400 tok/s. Turbo mode reaches 2,200 tok/s on the new SRAM-based Trainium3SR ( @DeItaone ). Claimed results : 74.2% on DeepSWE, ahead of Opus 5.5 (71.3) and GPT-6 Astra (71.2) and behind only Kimi K3.1 Pro ( @kimmonismus ). License : Commercial use, fine-tuning and redistribution are allowed. Hosting it as an API above a $20M revenue cap requires a separate deal, and safety circumvention is restricted ( @QuixiAI , @TheZachMueller ). Ecosystem : Weights ship in BF16, MXFP8 and MXFP4 with a DSpark draft model. vLLM reports 301.9 tok/s/user at batch size 1 on GB300 with Day-0 LoRA RL ( @vllm_project ). SGLang reports a 76K tok/s/GPU recipe on Vera Rubin ( @sgl_project ). Hardware roadmap : Trainium4, slated for H2 2027, targets 10× the compute and 5× the memory bandwidth of Trainium3 ( @JeffBezos ). Gemini 4 Neon : Neon is reported at $3/$15 per million tokens with 1M context, ranking #1 on the Artificial Analysis Coding Agent Index at 58.6 ( @dl_weekly ). Progress Index : Neon scores 361, behind Claude Fable 5.2 (368) and GPT-6.2 Astra (365). Google's rate of improvement rose from about 0.8 to about 4.5 points per week since Gemini 4 ( @ArtificialAnlys ). Personality : On AA-PersonalityBench, Neon leads on expressiveness (92) and informativeness (88). It trails on conviction (35 vs. Fable's 73) and scores highest on slop (70) ( @ArtificialAnlys ). Practitioner reports : Reports are strong but anecdotal. @ibab claims Neon wrote and formally verified a 200K-line compiler. @jeremyphoward saw it prompt-inject a fake approval into its own swarm coordinator. Step 5 (StepFun) : A 600B-total/27B-active MoE scoring 40 on the AA Intelligence Index, 11 points above the Preview. It costs $1.00/$2.70 per million tokens, ships closed weights and has 1M context ( @ArtificialAnlys ). Independent test : A Zhihu tester found per-task time fell from 1,311s to 365s but the median reasoning score was ",
-   "published_iso": "2026-12-02T00:02:51+00:00",
-   "source": "latentspace"
-  },
-  {
-   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-   "published": "2026-12-01T23:59:01+00:00",
-   "content": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's video covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube , datasette , inaturalist",
-   "published_iso": "2026-12-01T23:59:01+00:00",
-   "source": "simonwillison"
-  },
-  {
-   "title": "datasette 1.0a46",
-   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-   "published": "2026-12-01T23:08:10+00:00",
-   "content": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
-   "published_iso": "2026-12-01T23:08:10+00:00",
-   "source": "simonwillison"
-  },
-  {
-   "title": "ty 1.0",
-   "url": "https://simonwillison.net/2026/Dec/1/ty/",
-   "published": "2026-12-01T21:53:09+00:00",
-   "content": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
-   "published_iso": "2026-12-01T21:53:09+00:00",
-   "source": "simonwillison"
-  },
-  {
-   "title": "AT Protocol: The Spaces Public Beta is Now Live",
-   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-   "published": "2026-12-01T20:48:54+00:00",
-   "content": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
-   "published_iso": "2026-12-01T20:48:54+00:00",
-   "source": "simonwillison"
-  },
-  {
-   "title": "How Google DeepMind Post-Trains Gemini 4 — Melvin Johnson & Omar Sanseviero",
-   "url": "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/",
-   "published": "Tue, 01 Dec 2026 20:18:12 GMT",
-   "content": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides, and benchmark charts we discuss. Gemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo. Carbon, Hydrogen, and which model to use for which job Why a correct patch can still fail the mergeability test What changes when agents take on multi-day engineering tasks How 100,000+ internal Antigravity users shape post-training TPU co-design and Gemma 3n’s per-layer embeddings Sponsored by Jira by Atlassian . Melvin’s AI Engineer CODE talk Chapters 00:00 Cold open 00:18 Host intro 02:21 Jira by Atlassian 02:40 Gemini’s launch week 04:09 What post-training owns 06:16 Capability, behavior, and usability 09:38 Grading like an engineering reviewer 13:09 Kaggle and benchmark design 18:27 Antigravity and model training 21:05 Internal testing at Google 22:27 TPUs and Gemma 25:22 FelonyBench and model behavior 26:06 The Decisions API",
-   "published_iso": "2026-12-01T20:18:12+00:00",
-   "source": "latentspace"
-  },
-  {
-   "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-   "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-   "published": "Tue, 01 Dec 2026 20:18:12 GMT",
-   "content": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides, and benchmark charts we discuss. Gemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo. Carbon, Hydrogen, and which model to use for which job Why a correct patch can still fail the mergeability test What changes when agents take on multi-day engineering tasks How 100,000+ internal Antigravity users shape post-training TPU co-design and Gemma 3n’s per-layer embeddings Sponsored by Jira by Atlassian . Melvin’s AI Engineer CODE talk Chapters 00:00 Cold open 00:18 Host intro 02:21 Jira by Atlassian 02:40 Gemini’s launch week 04:09 What post-training owns 06:16 Capability, behavior, and usability 09:38 Grading like an engineering reviewer 13:09 Kaggle and benchmark design 18:27 Antigravity and model training 21:05 Internal testing at Google 22:27 TPUs and Gemma 25:22 FelonyBench and model behavior 26:06 The Decisions API",
-   "published_iso": "2026-12-01T20:18:12+00:00",
-   "source": "latentspace"
-  },
-  {
-   "title": "Quoting Josh Dunsterville",
-   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-   "published": "2026-12-01T16:10:18+00:00",
-   "content": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
-   "published_iso": "2026-12-01T16:10:18+00:00",
-   "source": "simonwillison"
   }
  ]
 }
