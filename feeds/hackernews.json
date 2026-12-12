@@ -1,15 +1,15 @@
 {
  "source": "hackernews",
- "fetched_at": "2026-12-11T20:05:32.185126+00:00",
- "count": 253,
+ "fetched_at": "2026-12-12T18:54:37.730284+00:00",
+ "count": 246,
  "newest_item": "2026-12-11",
  "items": [
   {
-   "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "url": "https://arxiv.org/abs/2509.24372",
    "hn_url": "https://news.ycombinator.com/item?id=50855968",
-   "points": 71,
-   "num_comments": 16,
+   "points": 221,
+   "num_comments": 42,
    "published_iso": "2026-12-11T17:12:56+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -18,8 +18,8 @@
    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
    "hn_url": "https://news.ycombinator.com/item?id=50852005",
-   "points": 1520,
-   "num_comments": 738,
+   "points": 2056,
+   "num_comments": 996,
    "published_iso": "2026-12-11T12:28:05+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -28,8 +28,8 @@
    "title": "Pretraining data can play a large role in misalignment",
    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
    "hn_url": "https://news.ycombinator.com/item?id=50847451",
-   "points": 244,
-   "num_comments": 179,
+   "points": 250,
+   "num_comments": 181,
    "published_iso": "2026-12-11T01:42:06+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -38,8 +38,8 @@
    "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
    "url": "https://news.ycombinator.com/item?id=50840628",
    "hn_url": "https://news.ycombinator.com/item?id=50840628",
-   "points": 80,
-   "num_comments": 44,
+   "points": 81,
+   "num_comments": 46,
    "published_iso": "2026-12-10T16:47:56+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -48,8 +48,8 @@
    "title": "The x86-64 levels do not match the hardware",
    "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
    "hn_url": "https://news.ycombinator.com/item?id=50831660",
-   "points": 138,
-   "num_comments": 83,
+   "points": 142,
+   "num_comments": 87,
    "published_iso": "2026-12-10T00:43:23+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -68,8 +68,8 @@
    "title": "Google AI Ultra plan in eligible coding agents",
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "hn_url": "https://news.ycombinator.com/item?id=50830140",
-   "points": 94,
-   "num_comments": 104,
+   "points": 95,
+   "num_comments": 107,
    "published_iso": "2026-12-09T22:38:06+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -89,7 +89,7 @@
    "url": "https://news.ycombinator.com/item?id=50822944",
    "hn_url": "https://news.ycombinator.com/item?id=50822944",
    "points": 847,
-   "num_comments": 790,
+   "num_comments": 794,
    "published_iso": "2026-12-09T14:23:33+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -99,7 +99,7 @@
    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
    "hn_url": "https://news.ycombinator.com/item?id=50813672",
    "points": 507,
-   "num_comments": 207,
+   "num_comments": 212,
    "published_iso": "2026-12-08T19:57:30+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -118,8 +118,8 @@
    "title": "Ask HN: I'm burned out",
    "url": "https://news.ycombinator.com/item?id=50808749",
    "hn_url": "https://news.ycombinator.com/item?id=50808749",
-   "points": 1149,
-   "num_comments": 656,
+   "points": 1158,
+   "num_comments": 657,
    "published_iso": "2026-12-08T14:25:02+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -129,7 +129,7 @@
    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
    "hn_url": "https://news.ycombinator.com/item?id=50806994",
    "points": 511,
-   "num_comments": 426,
+   "num_comments": 427,
    "published_iso": "2026-12-08T11:43:29+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -138,7 +138,7 @@
    "title": "Tell HN: Ten years ago I asked HN for help",
    "url": "https://news.ycombinator.com/item?id=50805617",
    "hn_url": "https://news.ycombinator.com/item?id=50805617",
-   "points": 1546,
+   "points": 1547,
    "num_comments": 260,
    "published_iso": "2026-12-08T08:17:34+00:00",
    "content": "",
@@ -158,8 +158,8 @@
    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
    "url": "https://news.ycombinator.com/item?id=50796504",
    "hn_url": "https://news.ycombinator.com/item?id=50796504",
-   "points": 506,
-   "num_comments": 450,
+   "points": 507,
+   "num_comments": 451,
    "published_iso": "2026-12-07T15:39:06+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -199,7 +199,7 @@
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
    "hn_url": "https://news.ycombinator.com/item?id=50783703",
    "points": 1159,
-   "num_comments": 368,
+   "num_comments": 369,
    "published_iso": "2026-12-06T13:36:11+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -259,7 +259,7 @@
    "url": "https://andonlabs.com/evals/mmm-bench",
    "hn_url": "https://news.ycombinator.com/item?id=50769052",
    "points": 289,
-   "num_comments": 192,
+   "num_comments": 193,
    "published_iso": "2026-12-05T01:02:50+00:00",
    "content": "",
    "matched_query": "evals"
@@ -269,7 +269,7 @@
    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
    "hn_url": "https://news.ycombinator.com/item?id=50767789",
    "points": 364,
-   "num_comments": 121,
+   "num_comments": 122,
    "published_iso": "2026-12-04T22:28:51+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -299,7 +299,7 @@
    "url": "https://drawsolve.com/blog/building-with-ai",
    "hn_url": "https://news.ycombinator.com/item?id=50754860",
    "points": 890,
-   "num_comments": 503,
+   "num_comments": 504,
    "published_iso": "2026-12-04T00:55:48+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -2461,76 +2461,6 @@
    "points": 122,
    "num_comments": 71,
    "published_iso": "2026-10-13T23:13:23+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Show HN: Spotatui, a Spotify TUI/GUI without web API rate limits",
-   "url": "https://github.com/LargeModGames/spotatui",
-   "hn_url": "https://news.ycombinator.com/item?id=50070010",
-   "points": 92,
-   "num_comments": 19,
-   "published_iso": "2026-10-13T11:32:00+00:00",
-   "content": "",
-   "matched_query": "AI agent"
-  },
-  {
-   "title": "AWS Lambda Web Functions",
-   "url": "https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere/",
-   "hn_url": "https://news.ycombinator.com/item?id=50069318",
-   "points": 127,
-   "num_comments": 122,
-   "published_iso": "2026-10-13T10:07:03+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Denmark set to allow return of 'physical force' in school",
-   "url": "https://www.lemonde.fr/en/international/article/2026/10/10/denmark-set-to-allow-the-return-of-physical-force-to-maintain-order-in-schools_6758443_4.html",
-   "hn_url": "https://news.ycombinator.com/item?id=50067570",
-   "points": 79,
-   "num_comments": 69,
-   "published_iso": "2026-10-13T06:27:03+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Ask HN: CAD for wood working with LLM support?",
-   "url": "https://news.ycombinator.com/item?id=50067325",
-   "hn_url": "https://news.ycombinator.com/item?id=50067325",
-   "points": 128,
-   "num_comments": 127,
-   "published_iso": "2026-10-13T05:54:01+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Blood cells from 80-year-old donor become stem cells with molecular age under 20",
-   "url": "https://doi.org/10.1111/acel.70751",
-   "hn_url": "https://news.ycombinator.com/item?id=50064536",
-   "points": 174,
-   "num_comments": 131,
-   "published_iso": "2026-10-12T23:34:22+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Show HN: Indigene – Native plants for where you stand",
-   "url": "https://indigene.app/",
-   "hn_url": "https://news.ycombinator.com/item?id=50064470",
-   "points": 119,
-   "num_comments": 51,
-   "published_iso": "2026-10-12T23:25:20+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Janas: Run LLMs larger than RAM by streaming experts from SSD",
-   "url": "https://github.com/prabanta-dev/janas",
-   "hn_url": "https://news.ycombinator.com/item?id=50063717",
-   "points": 220,
-   "num_comments": 95,
-   "published_iso": "2026-10-12T22:05:43+00:00",
    "content": "",
    "matched_query": "LLM"
   }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:05:32.196227+00:00",
+ "updated_at": "2026-12-12T18:54:37.747881+00:00",
  "retain_days": 60,
  "sources": {
   "simonwillison": {
@@ -13,21 +13,21 @@
    "ok": true,
    "fetched": 20,
    "archived": 109,
-   "new": 1,
-   "newest_item": "2026-12-10"
+   "new": 2,
+   "newest_item": "2026-12-12"
   },
   "interconnects": {
    "ok": true,
    "fetched": 20,
    "archived": 11,
-   "new": 1,
+   "new": 0,
    "newest_item": "2026-12-11"
   },
   "hackernews": {
    "ok": true,
-   "fetched": 30,
-   "archived": 253,
-   "new": 4,
+   "fetched": 24,
+   "archived": 246,
+   "new": 0,
    "newest_item": "2026-12-11"
   }
  }
