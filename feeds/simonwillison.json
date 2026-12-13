@@ -1,9 +1,23 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-12-12T18:54:35.765999+00:00",
- "count": 159,
- "newest_item": "2026-12-11",
+ "fetched_at": "2026-12-13T18:25:46.400769+00:00",
+ "count": 158,
+ "newest_item": "2026-12-12",
  "items": [
+  {
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "published": "2026-12-12T23:54:53+00:00",
+   "content": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky",
+   "published_iso": "2026-12-12T23:54:53+00:00"
+  },
+  {
+   "title": "datasette-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "published": "2026-12-12T23:35:39+00:00",
+   "content": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky , datasette , openai",
+   "published_iso": "2026-12-12T23:35:39+00:00"
+  },
   {
    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
@@ -1095,27 +1109,6 @@
    "published": "2026-10-14T21:23:01+00:00",
    "content": "Tool: Tree Appreciator Another game experiment with Claude. This one used the default Claude iPhone app (chat mode, not Claude Code mode), where I prompted Claude Opus 5.5 Max with: Build a three js game called \"Tree appreciator\" - it shows you two algorithmically generated trees and the game mechanics is about appreciating the differences between them. Think hard about how to make sure it is both fun and beautiful. Somewhat embarrassingly given my recent talk , I've found that telling Opus 5.5 \"make sure it is fun\" works uncomfortably well. In this case Claude crunched for 3 hours and 7 minutes before retuning a cosy little spot-the-difference game with music and animation and achievements that's quite compelling to play. Tags: game-design , javascript , ai , generative-ai , llms , claude , vibe-coding , three-js",
    "published_iso": "2026-10-14T21:23:01+00:00"
-  },
-  {
-   "title": "AI is mass decompiling games. That's both awesome and scary.",
-   "url": "https://simonwillison.net/2026/Oct/14/ai-is-mass-decompiling-games/",
-   "published": "2026-10-14T16:26:53+00:00",
-   "content": "AI is mass decompiling games. That&#x27;s both awesome and scary. Indie game developer Popcar talks about the recent wave of AI-powered decompilation of existing games, enabling weird mashups between existing games, and producing a boom in game preservation projects to get old games working on new hardware (often in a browser using WebAssembly). I like how this piece captures both the positives and the negatives of this new development: Most people already realized the scary part by now. If AI can decompile games and software, then the entire tech industry is about to explode. Anybody can decompile other software and use it any way they'd like, and nobody can stop them. Companies can steal from competitors. Your paid game or app can be open-sourced against your will. This isn't exclusive to old video games, we can apply this to any software. [...] This is also a big win for preservation. Old games can be ported, modified, enhanced, and made much more easily accessible than before. [...[ With console makers going all in on digital and games becoming entirely unplayable due to servers shutting down, this is fantastic news. We could own software we bought regardless of what the company thinks. Via Hacker News Tags: computer-history , game-design , ai , webassembly , generative-ai , llms , ai-ethics , coding-agents",
-   "published_iso": "2026-10-14T16:26:53+00:00"
-  },
-  {
-   "title": "Redesigning source control at Anthropic",
-   "url": "https://simonwillison.net/2026/Oct/13/redesigning-source-control-at-anthropic/",
-   "published": "2026-10-13T23:00:06+00:00",
-   "content": "Redesigning source control at Anthropic Interesting piece from Anthropic describing why and how they built their own custom alternative to Git, based on the dramatic increase in rate of changes to their code after the past six months. In May 2026, Anthropic averaged around 2,500 code changes merged per day; as of September, we merged over 30,000 per day. They included a chart showing those changes. I had Claude modify their chart ( code here ) to add markers for the public releases of each of their models in 2026: This shows public release dates, not the date when models became available for Anthropic's internal use. My guess is that the introduction of Fable/Mythos class models is a key factor in the increased coding velocity. \"Antique\" is their new code review system. The source control system is called Scion, and sounds to me like a reinvention of centralized source control along the lines of Subversion. ( Update : Anthropic credit Google's Piper and Meta's Sapling as \"prior art\" - it looks like the core concept of \"derived data\" was heavily inspired by Mononoke , the server component of Sapling.) They had some pretty extreme requirements: The history of our main branch alone is almost 100 GB, and a compressed working copy is over 25 GB. We perform on the order of 25 million code checkouts per day for CI, before counting developer environments, agent sandboxes, and research jobs. Fetched naively, that would be over 600 PB of git traffic per day. The new system was built by a team of seven people, and the migration from Git was completed in five months. When asked on Hacker News about the lack of offline support, Scion engineer Nick G replied : Since Claude is by far the heaviest user of Scion and is necessarily online, this just wasn't important to do. As an aside, I've been trying adversarial review in my own projects recently, where you have a model try and find flaws (I often play Claude and GPT off against each other). This note from the article reflected my own experience with that: Anthropic also makes extensive use of adversarial review, and, while this is incredibly effective in many ways, it can also be myopic, so skilled engineers needed to steer Claude away from over-engineering parts of the system in response to hypothetical concerns. Via Hacker News Tags: git , migrations , version-control , ai , generative-ai , llms , anthropic , agentic-engineering",
-   "published_iso": "2026-10-13T23:00:06+00:00"
-  },
-  {
-   "title": "llm-gemini 0.35",
-   "url": "https://simonwillison.net/2026/Oct/13/llm-gemini/",
-   "published": "2026-10-13T22:28:54+00:00",
-   "content": "Release: llm-gemini 0.35 I added support to llm-gemini for the new Gemini 4 Argon model, made available today via the Gemini API and for customers of their $100/month subscription plan. Here are the low, medium and high pelicans . As expected, they are all excellent: Gemini has a track record of producing great SVGs, and are the only lab where I know their staff have invested in SVG specifically (and who have boasted about their pelicans before.) Here's the \"high\" illustration, which cost me 17.166 cents: The pricing is interesting. At launch, Argon is $2/million input and $10/million output - the same price as GPT-6 Sol, half the price of Claude Opus 5.5 and 1/5th the price of Claude Fable 5.1 and GPT-6 Astra. But on December 1st Argon is set to double in price - so it will be the same price as Opus 5.5. Prices like this aren't really comparable these days since what really matters is how many tokens a model takes to achieve a goal within an agentic harness. One useful clue for that comes from Artificial Analysis, who publish the total cost to run their benchmark using each model. Argon is looking very good there - costing $2,407 to run the benchmark, putting it close to GLM-5.3 and significantly cheaper than OpenAI, Anthropic, and Meta's latest models. When the price doubles it will still be a little cheaper than GPT-6 Astra. (I used ChatGPT to edit that chart ! The data is all correct, I checked - I needed to get that Gemini 4 Argon info box to display without overlapping the other numbers.) Some bonus examples using Gemini 4 Argon: here's Generate an SVG of an armadillo in fishnet tights jaywalking on Mars , here's a Fabergé egg it created for me using Blender, and DeepMind staffer @fofrAI shared a video of a pelican riding a bike, using fourier epicycles . That's a fun new twist! Tags: google , ai , generative-ai , llms , llm , gemini , llm-pricing , pelican-riding-a-bicycle , llm-release",
-   "published_iso": "2026-10-13T22:28:54+00:00"
   }
  ]
 }
