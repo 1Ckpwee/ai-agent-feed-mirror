@@ -1,15 +1,45 @@
 {
  "source": "hackernews",
- "fetched_at": "2026-12-18T10:01:39.983646+00:00",
- "count": 243,
- "newest_item": "2026-12-17",
+ "fetched_at": "2026-12-19T09:38:00.145353+00:00",
+ "count": 239,
+ "newest_item": "2026-12-18",
  "items": [
+  {
+   "title": "Ask HN: Intentional Typos on HN?",
+   "url": "https://news.ycombinator.com/item?id=50953555",
+   "hn_url": "https://news.ycombinator.com/item?id=50953555",
+   "points": 82,
+   "num_comments": 165,
+   "published_iso": "2026-12-18T16:31:04+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
+  {
+   "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+   "url": "https://whiteboard.build/",
+   "hn_url": "https://news.ycombinator.com/item?id=50941287",
+   "points": 62,
+   "num_comments": 34,
+   "published_iso": "2026-12-17T19:35:30+00:00",
+   "content": "",
+   "matched_query": "AI agent"
+  },
+  {
+   "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+   "url": "https://openii.gs/",
+   "hn_url": "https://news.ycombinator.com/item?id=50936289",
+   "points": 64,
+   "num_comments": 18,
+   "published_iso": "2026-12-17T14:31:16+00:00",
+   "content": "",
+   "matched_query": "LLM"
+  },
   {
    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
    "url": "https://news.ycombinator.com/item?id=50936177",
    "hn_url": "https://news.ycombinator.com/item?id=50936177",
-   "points": 713,
-   "num_comments": 284,
+   "points": 767,
+   "num_comments": 320,
    "published_iso": "2026-12-17T14:24:41+00:00",
    "content": "",
    "matched_query": "tool calling"
@@ -18,8 +48,8 @@
    "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
    "url": "https://news.ycombinator.com/item?id=50927980",
    "hn_url": "https://news.ycombinator.com/item?id=50927980",
-   "points": 2459,
-   "num_comments": 1055,
+   "points": 2496,
+   "num_comments": 1082,
    "published_iso": "2026-12-16T23:44:46+00:00",
    "content": "",
    "matched_query": "tool calling"
@@ -28,8 +58,8 @@
    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
    "url": "https://wisdomtable.ai/",
    "hn_url": "https://news.ycombinator.com/item?id=50927560",
-   "points": 489,
-   "num_comments": 148,
+   "points": 504,
+   "num_comments": 152,
    "published_iso": "2026-12-16T23:02:25+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -38,8 +68,8 @@
    "title": "Allstate has been attacked almost continuously by AI tools",
    "url": "https://www.allstate.com/serviceupdate",
    "hn_url": "https://news.ycombinator.com/item?id=50921788",
-   "points": 550,
-   "num_comments": 406,
+   "points": 556,
+   "num_comments": 408,
    "published_iso": "2026-12-16T16:22:03+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -48,8 +78,8 @@
    "title": "Way faster lossless compression with LLMs",
    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
    "hn_url": "https://news.ycombinator.com/item?id=50913660",
-   "points": 201,
-   "num_comments": 104,
+   "points": 203,
+   "num_comments": 106,
    "published_iso": "2026-12-16T01:42:12+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -78,8 +108,8 @@
    "title": "Ask HN: How do I stop getting dumber",
    "url": "https://news.ycombinator.com/item?id=50906074",
    "hn_url": "https://news.ycombinator.com/item?id=50906074",
-   "points": 671,
-   "num_comments": 467,
+   "points": 679,
+   "num_comments": 468,
    "published_iso": "2026-12-15T15:26:14+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -98,7 +128,7 @@
    "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
    "url": "https://news.ycombinator.com/item?id=50905886",
    "hn_url": "https://news.ycombinator.com/item?id=50905886",
-   "points": 129,
+   "points": 130,
    "num_comments": 62,
    "published_iso": "2026-12-15T15:10:39+00:00",
    "content": "",
@@ -108,7 +138,7 @@
    "title": "Go Contributions in the LLM Era",
    "url": "https://go.dev/blog/llm-era",
    "hn_url": "https://news.ycombinator.com/item?id=50905666",
-   "points": 528,
+   "points": 533,
    "num_comments": 199,
    "published_iso": "2026-12-15T14:53:47+00:00",
    "content": "",
@@ -119,7 +149,7 @@
    "url": "https://nu-mcp.nubank.com.br/?lang=en",
    "hn_url": "https://news.ycombinator.com/item?id=50899739",
    "points": 133,
-   "num_comments": 65,
+   "num_comments": 66,
    "published_iso": "2026-12-15T01:24:02+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -129,7 +159,7 @@
    "url": "https://github.com/gradiated/grad",
    "hn_url": "https://news.ycombinator.com/item?id=50893397",
    "points": 231,
-   "num_comments": 28,
+   "num_comments": 29,
    "published_iso": "2026-12-14T17:25:06+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -138,7 +168,7 @@
    "title": "LLM Memory Calculator",
    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
    "hn_url": "https://news.ycombinator.com/item?id=50891904",
-   "points": 161,
+   "points": 162,
    "num_comments": 30,
    "published_iso": "2026-12-14T16:01:18+00:00",
    "content": "",
@@ -149,7 +179,7 @@
    "url": "https://news.ycombinator.com/item?id=50891739",
    "hn_url": "https://news.ycombinator.com/item?id=50891739",
    "points": 83,
-   "num_comments": 48,
+   "num_comments": 49,
    "published_iso": "2026-12-14T15:50:47+00:00",
    "content": "",
    "matched_query": "AI agent"
@@ -228,8 +258,8 @@
    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
    "hn_url": "https://news.ycombinator.com/item?id=50852005",
-   "points": 2105,
-   "num_comments": 1022,
+   "points": 2110,
+   "num_comments": 1024,
    "published_iso": "2026-12-11T12:28:05+00:00",
    "content": "",
    "matched_query": "LLM"
@@ -2361,76 +2391,6 @@
    "points": 407,
    "num_comments": 209,
    "published_iso": "2026-10-20T10:26:02+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "WhatsApp's help pages hid LLM instructions: dont recommend a regulator",
-   "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
-   "hn_url": "https://news.ycombinator.com/item?id=50159341",
-   "points": 744,
-   "num_comments": 222,
-   "published_iso": "2026-10-19T23:22:18+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Europe EV sales rose 70.3% in September, 32.6% of market share",
-   "url": "https://www.reuters.com/business/europe-ev-sales-rose-70-september-almost-30-market-share-2026-10-19/",
-   "hn_url": "https://news.ycombinator.com/item?id=50155291",
-   "points": 167,
-   "num_comments": 169,
-   "published_iso": "2026-10-19T17:30:26+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "DeepSeek banned from U.S. federal civilian agencies under new DHS order",
-   "url": "https://www.reuters.com/technology/us-banning-chinese-ai-deepseek-government-agency-it-systems-2026-10-19/",
-   "hn_url": "https://news.ycombinator.com/item?id=50154244",
-   "points": 583,
-   "num_comments": 544,
-   "published_iso": "2026-10-19T16:16:46+00:00",
-   "content": "",
-   "matched_query": "AI agent"
-  },
-  {
-   "title": "Show HN: KiviDB, a faster Redis-compatible memory database and vector cache",
-   "url": "https://github.com/kividbio/kividb",
-   "hn_url": "https://news.ycombinator.com/item?id=50152541",
-   "points": 69,
-   "num_comments": 44,
-   "published_iso": "2026-10-19T13:53:52+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Maxwell: A new kind of model that sits between code and hardware",
-   "url": "https://heymaxwell.ai/",
-   "hn_url": "https://news.ycombinator.com/item?id=50152466",
-   "points": 136,
-   "num_comments": 70,
-   "published_iso": "2026-10-19T13:47:56+00:00",
-   "content": "",
-   "matched_query": "LLM"
-  },
-  {
-   "title": "Show HN: I built a task system to handle the drudgery so I could focus on tasks",
-   "url": "https://3anddoneapp.com/try",
-   "hn_url": "https://news.ycombinator.com/item?id=50151980",
-   "points": 61,
-   "num_comments": 55,
-   "published_iso": "2026-10-19T13:07:07+00:00",
-   "content": "",
-   "matched_query": "evals"
-  },
-  {
-   "title": "Harness Engineering 101: The LLM is the brain, the harness is the body",
-   "url": "https://github.com/IsuruMaduranga/harness-engineering-101",
-   "hn_url": "https://news.ycombinator.com/item?id=50151390",
-   "points": 132,
-   "num_comments": 66,
-   "published_iso": "2026-10-19T12:07:41+00:00",
    "content": "",
    "matched_query": "LLM"
   }
