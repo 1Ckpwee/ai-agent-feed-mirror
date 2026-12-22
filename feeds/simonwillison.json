@@ -1,9 +1,30 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-12-21T11:10:44.800978+00:00",
+ "fetched_at": "2026-12-22T10:45:40.249597+00:00",
  "count": 172,
- "newest_item": "2026-12-20",
+ "newest_item": "2026-12-21",
  "items": [
+  {
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "published": "2026-12-21T23:59:32+00:00",
+   "content": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). &mdash; Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+   "published_iso": "2026-12-21T23:59:32+00:00"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "published": "2026-12-21T23:47:39+00:00",
+   "content": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
+   "published_iso": "2026-12-21T23:47:39+00:00"
+  },
+  {
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+   "published": "2026-12-21T20:27:51+00:00",
+   "content": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+   "published_iso": "2026-12-21T20:27:51+00:00"
+  },
   {
    "title": "The Web Component (Datasette Advent Day 20)",
    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
@@ -57,7 +78,7 @@
    "title": "datasette-unsafe-root-for-all 0.1a0",
    "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
    "published": "2026-12-18T15:33:37+00:00",
-   "content": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+   "content": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette --root Tags: datasette , uv",
    "published_iso": "2026-12-18T15:33:37+00:00"
   },
   {
@@ -1186,27 +1207,6 @@
    "published": "2026-10-23T19:40:54+00:00",
    "content": "Introducing Kimi K3.1 Pro Kimi K3.1 Pro landed on the Kimi API today - it's not yet open weights, but Moonshot promise \"Full model weights will be released by Nov 4, 2026\". They're also offering a \"Highspeed\" version that's 2-3x faster, at twice the price (except for input token cache hits, which are priced the same). The US dollar pricing is $2.00/million tokens for input and $10/million for output - the same as GPT-6.1 Sol and half the price of Claude Opus 5.5. Moonshot's own benchmarks show Kimi as approximately level with Opus 5.5 and GPT-6 Astra - beating them on a few benchmarks, coming close on others. Artificial Analysis scored Kimi at 55 - ahead of Claude Fable 5.1, GPT-6 Astra, and Gemini 4 Argon (all at 53) and behind only Claude Opus 5.5 (58). This is the first time a (soon-to-be) open weight model has scored this highly against the frontier. I tried it out via the Moonshot API using the llm openai endpoint command I added to LLM 0.32 back in August: llm openai endpoint \\ https://api.moonshot.ai/v1 \\ --key kimi \\ -m kimi-k3.1-pro \\ \"Generate an SVG of a pelican riding a bicycle\" \\ --responses \\ -o reasoning_effort low \\ > kimi-k3.1-pro-pelican-low.stdout.txt \\ 2> kimi-k3.1-pro-pelican-low.stderr.txt llm openai endpoint can run prompts against any OpenAI-compatible endpoint but doesn't log the results, hence the extra options to save stdout and stderr (the reasoning trace). Here are the pelicans I got for Kimi K3.1 Pro on the three reasoning levels it supports - low, medium, and max. This is max: For comparison, I ran fresh pelicans against Kimi K3 on those three reasoning levels. Via Hacker News Tags: ai , generative-ai , llms , llm , llm-pricing , pelican-riding-a-bicycle , llm-release , ai-in-china , moonshot , kimi",
    "published_iso": "2026-10-23T19:40:54+00:00"
-  },
-  {
-   "title": "DE STAAT - FREEDOM (Official Music Video)",
-   "url": "https://simonwillison.net/2026/Oct/22/de-staat-freedom/",
-   "published": "2026-10-22T19:42:26+00:00",
-   "content": "DE STAAT - FREEDOM (Official Music Video) OK well this is a first for me... at 00:44 in this new music video by Dutch alternative rock band De Staat : The visual effects are credited to Matties Grooten of Fake it or Leave it . Via flir on Hacker News Tags: music , ai , generative-ai , pelican-riding-a-bicycle",
-   "published_iso": "2026-10-22T19:42:26+00:00"
-  },
-  {
-   "title": "Donating Agent Skills to the Agentic AI Foundation",
-   "url": "https://simonwillison.net/2026/Oct/22/donating-agent-skills/",
-   "published": "2026-10-22T18:09:56+00:00",
-   "content": "Donating Agent Skills to the Agentic AI Foundation News today from Anthropic: We’re committed to keeping Agent Skills open, community-driven, and vendor-neutral. Today, we are donating the standard to the Agentic AI Foundation (AAIF) under the Linux Foundation, which we co-founded with Block and OpenAI last year, and to which we donated the Model Context Protocol (MCP). I'm pleased to note I called this one last December , when Anthropic first declared skills to be an \"open standard\": I wouldn't be surprised to see this end up in the AAIF , recently the new home of the MCP specification. Fun side note: since my blog content is available to Claude via the datasette-mcp plugin I found that post by prompting Claude to \" Use simonwillison.net MCP to find if I ever talked about how I want skills to be donated to a standards body \". Tags: standards , ai , generative-ai , llms , anthropic , model-context-protocol , skills",
-   "published_iso": "2026-10-22T18:09:56+00:00"
-  },
-  {
-   "title": "Quoting Armin Ronacher",
-   "url": "https://simonwillison.net/2026/Oct/22/armin-ronacher/",
-   "published": "2026-10-22T15:34:13+00:00",
-   "content": "As fun as AI is, we built so much bad software over the last 30 years, and now the universe is punishing us for our sins. &mdash; Armin Ronacher Tags: security , generative-ai , armin-ronacher , ai , ai-security-research , llms",
-   "published_iso": "2026-10-22T15:34:13+00:00"
   }
  ]
 }
