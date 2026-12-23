@@ -1,9 +1,44 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-12-22T10:45:40.249597+00:00",
- "count": 172,
- "newest_item": "2026-12-21",
+ "fetched_at": "2026-12-23T10:53:05.602113+00:00",
+ "count": 175,
+ "newest_item": "2026-12-23",
  "items": [
+  {
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "published": "2026-12-23T10:29:47+00:00",
+   "content": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. &mdash; Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+   "published_iso": "2026-12-23T10:29:47+00:00"
+  },
+  {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "published": "2026-12-22T23:58:27+00:00",
+   "content": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+   "published_iso": "2026-12-22T23:58:27+00:00"
+  },
+  {
+   "title": "datasette-export-database 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "published": "2026-12-22T23:57:20+00:00",
+   "content": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+   "published_iso": "2026-12-22T23:57:20+00:00"
+  },
+  {
+   "title": "llm-anthropic 0.32",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "published": "2026-12-22T23:53:09+00:00",
+   "content": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "published_iso": "2026-12-22T23:53:09+00:00"
+  },
+  {
+   "title": "asgi-gzip 0.4",
+   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "published": "2026-12-22T23:49:26+00:00",
+   "content": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+   "published_iso": "2026-12-22T23:49:26+00:00"
+  },
   {
    "title": "Quoting Artificial Analysis",
    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -24,6 +59,13 @@
    "published": "2026-12-21T20:27:51+00:00",
    "content": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
    "published_iso": "2026-12-21T20:27:51+00:00"
+  },
+  {
+   "title": "Fetching and streaming user-provided URLs with safehttpx",
+   "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+   "published": "2026-12-21T04:55:00+00:00",
+   "content": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. You need protection against maliciously large responses, or tarpit URLs that tie up your client by trickling back content at a deliberately slow speed. You need to watch out for DNS rebinding attacks , where you resolve DNS from an attacker's server which then switches the response to something malicious in between your initial check and your final response. I went looking for a Python library for this and found safehttpx , recently reworked on top of httpx2 by Gradio. Here's a research report where I had Codex + GPT-6.3 Astra evaluate the library for me. Tags: sandboxing , python , httpx",
+   "published_iso": "2026-12-21T04:55:00+00:00"
   },
   {
    "title": "The Web Component (Datasette Advent Day 20)",
@@ -1186,27 +1228,6 @@
    "published": "2026-10-25T15:10:19+00:00",
    "content": "Tool: Seam Cutter I built this weird and very specific cropping tool - it lets you create a horizontal or vertical cut across an image, then slide the two sides relative to each other. Effectively it lets you crop out a section in the middle of an image. I wanted this because I often use Tailor on my iPhone to stitch several screenshots together into lot long image, but sometimes I find myself wanting to crop out a section in the middle - to redact an irrelevant prompt from a transcript, for example. Tags: tools",
    "published_iso": "2026-10-25T15:10:19+00:00"
-  },
-  {
-   "title": "battledrones v14: Compass Rose, a four player map",
-   "url": "https://simonwillison.net/2026/Oct/24/battledrones/",
-   "published": "2026-10-24T03:59:57+00:00",
-   "content": "Release: battledrones v14: Compass Rose, a four player map I added four player online mode to Battledrones - previous maps were limited to two. Here's the initial prompt I used: Add a new map for a four player battle - four way rotational symmetry, up to four AI players, works with the WebSocket non-audio based multiplayer mode so up to four human players can join (any spare slots use AI) Claude Opus 5.5 added a new map called \"Compass Rose\" and modified the WebSockets multiplayer network code to support up to four players for that map, joining via share links or QR codes. The new teams use robots themed in purple and green, joining the existing blue and red designs. You can preview those colors in the updated model browser . Here's a replay link to watch a four way AI battle with the \"Goliath Armada\" mutator turned on, where each side starts with four giant Goliath mech units. Tags: game-design , projects , claude",
-   "published_iso": "2026-10-24T03:59:57+00:00"
-  },
-  {
-   "title": "Quick Study",
-   "url": "https://simonwillison.net/2026/Oct/23/quick-study-painter/",
-   "published": "2026-10-23T21:35:13+00:00",
-   "content": "Tool: Quick Study Prompt to Claude Opus 5.5 High : Build an artifact where you open a photo and it rapidly (in a few seconds) paints a version of that photo using a canvas element and simulated paintbrush See also my previous experiment getting Claude Fable to simulate a watercolor illustration with P5.js. Quick Study uses Sobel edge detection , with no external libraries beyond Google Fonts. Tags: tools",
-   "published_iso": "2026-10-23T21:35:13+00:00"
-  },
-  {
-   "title": "Introducing Kimi K3.1 Pro",
-   "url": "https://simonwillison.net/2026/Oct/23/kimi-k31-pro/",
-   "published": "2026-10-23T19:40:54+00:00",
-   "content": "Introducing Kimi K3.1 Pro Kimi K3.1 Pro landed on the Kimi API today - it's not yet open weights, but Moonshot promise \"Full model weights will be released by Nov 4, 2026\". They're also offering a \"Highspeed\" version that's 2-3x faster, at twice the price (except for input token cache hits, which are priced the same). The US dollar pricing is $2.00/million tokens for input and $10/million for output - the same as GPT-6.1 Sol and half the price of Claude Opus 5.5. Moonshot's own benchmarks show Kimi as approximately level with Opus 5.5 and GPT-6 Astra - beating them on a few benchmarks, coming close on others. Artificial Analysis scored Kimi at 55 - ahead of Claude Fable 5.1, GPT-6 Astra, and Gemini 4 Argon (all at 53) and behind only Claude Opus 5.5 (58). This is the first time a (soon-to-be) open weight model has scored this highly against the frontier. I tried it out via the Moonshot API using the llm openai endpoint command I added to LLM 0.32 back in August: llm openai endpoint \\ https://api.moonshot.ai/v1 \\ --key kimi \\ -m kimi-k3.1-pro \\ \"Generate an SVG of a pelican riding a bicycle\" \\ --responses \\ -o reasoning_effort low \\ > kimi-k3.1-pro-pelican-low.stdout.txt \\ 2> kimi-k3.1-pro-pelican-low.stderr.txt llm openai endpoint can run prompts against any OpenAI-compatible endpoint but doesn't log the results, hence the extra options to save stdout and stderr (the reasoning trace). Here are the pelicans I got for Kimi K3.1 Pro on the three reasoning levels it supports - low, medium, and max. This is max: For comparison, I ran fresh pelicans against Kimi K3 on those three reasoning levels. Via Hacker News Tags: ai , generative-ai , llms , llm , llm-pricing , pelican-riding-a-bicycle , llm-release , ai-in-china , moonshot , kimi",
-   "published_iso": "2026-10-23T19:40:54+00:00"
   }
  ]
 }

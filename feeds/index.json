@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-22T10:45:43.145692+00:00",
+ "updated_at": "2026-12-23T10:53:08.838813+00:00",
  "retain_days": 60,
  "sources": {
   "simonwillison": {
    "ok": true,
    "fetched": 30,
-   "archived": 172,
-   "new": 3,
-   "newest_item": "2026-12-21"
+   "archived": 175,
+   "new": 6,
+   "newest_item": "2026-12-23"
   },
   "latentspace": {
    "ok": true,
    "fetched": 20,
-   "archived": 92,
-   "new": 3,
-   "newest_item": "2026-12-22"
+   "archived": 91,
+   "new": 1,
+   "newest_item": "2026-12-23"
   },
   "interconnects": {
    "ok": true,
@@ -25,10 +25,10 @@
   },
   "hackernews": {
    "ok": true,
-   "fetched": 35,
-   "archived": 236,
-   "new": 4,
-   "newest_item": "2026-12-21"
+   "fetched": 39,
+   "archived": 241,
+   "new": 6,
+   "newest_item": "2026-12-23"
   }
  }
 }
