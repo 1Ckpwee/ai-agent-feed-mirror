@@ -1,9 +1,16 @@
 {
  "source": "simonwillison",
- "fetched_at": "2026-12-24T10:54:15.411227+00:00",
+ "fetched_at": "2026-12-25T11:04:21.837748+00:00",
  "count": 176,
- "newest_item": "2026-12-23",
+ "newest_item": "2026-12-24",
  "items": [
+  {
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "published": "2026-12-24T22:58:15+00:00",
+   "content": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+   "published_iso": "2026-12-24T22:58:15+00:00"
+  },
   {
    "title": "Datasette Edit (Datasette Advent Day 23)",
    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
@@ -1228,13 +1235,6 @@
    "published": "2026-10-26T16:15:00+00:00",
    "content": "Research: webframe: evaluated as a scraper and a sandbox webframe is a neat little project from Jeff Lindsay which lets you \"run a web page like a program\" - you point it at a URL or file and it executes it in a hidden headless web view and outputs console.log() to standard output and any exceptions to standard error. It's written in Go on top of the glaze library, which provides access to a system browser (\"WKWebView on macOS, WebKitGTK on Linux, WebView2 on Windows\") so it doesn't need to bundle its own browser engine. It reminds me of my own shot-scraper javascript tool, albeit in a much smaller package that doesn't depend on Playwright. I had Claude Opus 5.5 put it through its paces and prepare a research report for me. Here's the prompt I used: Explore https://github.com/tractordev/webframe try running it and put it though its paces, build a few exploratory prototypes, then evaluate it as a potential sandboxing tool and as a tool for scraping web pages using the same patterns encouraged by the \"shot-scraper JavaScript\" command (see simonw/shot-scraper on GitHub, docs directory) Tags: browsers , go , javascript , jeff-lindsay , shot-scraper",
    "published_iso": "2026-10-26T16:15:00+00:00"
-  },
-  {
-   "title": "Seam Cutter",
-   "url": "https://simonwillison.net/2026/Oct/25/seam-cutter/",
-   "published": "2026-10-25T15:10:19+00:00",
-   "content": "Tool: Seam Cutter I built this weird and very specific cropping tool - it lets you create a horizontal or vertical cut across an image, then slide the two sides relative to each other. Effectively it lets you crop out a section in the middle of an image. I wanted this because I often use Tailor on my iPhone to stitch several screenshots together into lot long image, but sometimes I find myself wanting to crop out a section in the middle - to redact an irrelevant prompt from a transcript, for example. Tags: tools",
-   "published_iso": "2026-10-25T15:10:19+00:00"
   }
  ]
 }
